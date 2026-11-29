@@ -1,6 +1,7 @@
 .agents/
 .DS_Store
 *.zip
+!chatgpt/*.zip
 __pycache__/
 *.pyc
 custom/*
