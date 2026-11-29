@@ -2,7 +2,7 @@ Skill,Score,Source SHA-256,C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,Open checks
 assemble-prospect-list,10,9558360ea16bf8f5018077af1a9f750abd4b8c95bff9610204c43864b19bedeb,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,
 brief-an-account,10,8c01725c73d18b36d5dae7d718e1bedb561fdea1b031e3e548b7e7a04ec742d2,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,
 build-brand-system,9,5c15c528bc444ed5aef23ca81b99daceecbb9204622e326798517e67316a097f,pass,pass,pass,pass,pass,unknown,pass,pass,pass,pass,C6
-build-marketing-one-sheet,9,ab139abb9b3b74e1075dec5fd7ea1298c494d1af30d6146cfceb5149b3fe6e14,pass,pass,pass,pass,pass,unknown,pass,pass,pass,pass,C6
+build-marketing-one-sheet,10,c84180a10773f920416342b4615541a0db79fbb6aa5129b40b9e5fe946082786,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,
 build-proof-library,10,5ba46e989675e2d597e6190cee87d38281bda10d7c9210df32da117114a599fe,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,
 build-sales-deck,9,d57417d20414a737895501448deb051fa615f132c7430f9133e5b23b97d13508,pass,pass,pass,pass,pass,unknown,pass,pass,pass,pass,C6
 build-target-accounts,10,21b824bd69ba10d3fa34953ddecdd20714edbd63f8ac7a41b5a0f46ee876dd0f,pass,pass,pass,pass,pass,pass,pass,pass,pass,pass,
