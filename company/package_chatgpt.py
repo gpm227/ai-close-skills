@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "plugins/department-skills/skills"
 OUTPUT = ROOT / "chatgpt"
 RESOURCE_DIRS = ("agents", "assets", "examples", "references", "scripts")
-# Point users of a public ZIP to the current catalog, including replacements for merged jobs.
-PUBLIC_EDITION = "https://github.com/gpm227/ai-close-skills/blob/main"
+# Published catalog revision containing the 36 surviving package links.
+PUBLIC_EDITION = "https://github.com/gpm227/ai-close-skills/blob/d9080dbc4057d22e405d42b19b9326bcac703786"
 
 
 def setup_note(skill):
@@ -39,7 +39,7 @@ def setup_note(skill):
         return opening + ("Your company owns this release. Read `company/DEPLOY.md` in the private repository "
                           "for team setup, updates and rollback. Use the included `RELEASE.json` to identify the version.\n")
     return opening + (
-        f"[Browse the current skills]({PUBLIC_EDITION}/CATALOG.md) · "
+        f"[Browse the skills in this edition]({PUBLIC_EDITION}/CATALOG.md) · "
         f"[Read the deployment guide]({PUBLIC_EDITION}/company/DEPLOY.md)\n"
     )
 
