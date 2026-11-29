@@ -26,3 +26,9 @@ The card identifies the contracting entity, unit, geography, endpoints, source o
 ## Edge prompt
 
 Replace O1 with two equally current, unsigned sales notes, one applying the band to national sites and the other to Iowa sites. A prospect has four in Iowa and eight nationally. Show both outcomes and the single owner decision that settles classification. Do not promote either definition to a hard rule.
+
+## Can a rep observe the signal?
+
+A signed service policy has no onboarding requirement. The CRM says a winner completed your implementation workshop after its contract was signed. A lost account has no workshop note.
+
+**Check.** Omit the workshop as an acquisition signal: the dated event follows purchase. Missing activity on the loss is unknown. If a buyer attended an open workshop before evaluation, label it a testable signal for subsequent accounts, with no hard gate.

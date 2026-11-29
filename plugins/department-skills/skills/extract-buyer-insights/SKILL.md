@@ -7,6 +7,8 @@ description: "Pulls what buyers actually said out of call transcripts or notes, 
 
 Analyze what buyers said about a specific job, decision or concern. Work from identifiable transcripts or notes and account mappings. Separate internal research from clearance to publish any quote.
 
+If the user names an interview set, inspect its accessible transcripts, call roster and account map before asking them to paste quotes. When one call includes a buyer and an adviser, record whose process each describes. When an account changes its answer after a rollout, retain both dated observations. Count it once within a given period. For a current-state question use its latest supported state; for a historical theme report the change. A contradiction between two roles can remain unresolved even when one spoke later.
+
 ## Code the evidence
 
 1. Assign each call, account and utterance an ID, speaker and locator (timestamp, turn or note line). Preserve exact words for quotes. Label paraphrased meeting notes as notes. For unattributed text, keep speaker or account unknown.

@@ -29,3 +29,7 @@ Count the directory text including spaces and punctuation; exclude the placement
 ## Boundary test
 
 If the directory requests a 15-character product name, the locked 23-character name cannot fit. Hold that placement and ask the placement owner for an approved short name or a larger field. Keep the product card complete. Do not quietly shorten the registered name or truncate the scope of a performance claim.
+
+## Check an accented name in a byte-limited field
+
+The API permits 14 UTF-8 bytes. Proposed locked title “Café Grid Pad” is 13 code points and 14 bytes, so it fits exactly. A trailing full stop makes it 15 bytes; omit optional punctuation, preserve the name, and leave other placements independent.

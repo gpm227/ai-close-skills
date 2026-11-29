@@ -33,6 +33,10 @@ For colors, test the foreground/background pair where it is actually used, inclu
 
 Use a written recipe and point to an existing example for a standards request. Build a new specimen only if the user requests one. Record which existing renders and delivery sizes you actually inspected. Document applicable failure cases and scope untested combinations explicitly.
 
+For a recognizably branded surface, capture one arrangement worth preserving in addition to its values. For example, a dosage label stays next to its unit while a secondary note moves below the row. Check that relationship in the narrow layout and specify which part may move. An unused token or an older slide with a different marker has no authority over a released web component.
+
+If the foreground or surface is translucent, first composite each layer over its actual backdrop, back to front. A nominal token ratio can pass while the visible text fails. For uniform sRGB fills, the optional [local contrast calculator](scripts/pair.py) takes background, foreground and foreground opacity: `python3 scripts/pair.py '#F2EEE8' '#112327' 0.62`. Use its effective color and ratio with the rule for that placement. For gradients, photos, blend modes and text over moving content, inspect the rendered role across representative states. A measured ratio alone cannot settle the owner’s visual preference.
+
 ## What you get back
 
 A role-to-value table, layout recipes, links to approved assets, and a checklist. Every entry is marked observed, specified, or proposed.

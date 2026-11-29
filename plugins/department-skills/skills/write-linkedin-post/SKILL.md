@@ -13,6 +13,12 @@ Break the notes into what the author witnessed, what someone reported, and the a
 
 Read the samples for two distinctive, transferable writing choices such as sentence rhythm, verbs or the way the author admits uncertainty. Write down what to keep from each example. Use the supplied samples for voice only; their unrelated events and claims do not become facts in the post. With no sample, request a short spoken take or return a provisional draft with a named voice assumption.
 
+## Keep incidents and voice separate
+
+When notes include more than one event, mark each one's date or sequence, actor and cleared detail before drafting. Do not import a colleague, line of dialogue, outcome or object from one incident into another to improve the opening. Put separate jobs in separate moments, or use only the one that supports the point. Removing a name does not clear a unique sequence of private events.
+
+A different hook must work when pasted over the original first line. Test both versions, including any locked wording, character or word limit and the author's basis for the claim. If the first line is locked, put the locked words elsewhere unchanged or return an alternative that keeps them. Check the body and each complete alternate separately; counts exclude private notes unless the brief says otherwise.
+
 ## Draft and verify
 
 Start where the evidence is strongest. Develop one point, in ordinary paragraphs that read naturally on a phone. Make the conclusion no broader than the observation. An invitation to reply belongs only when the author wants an answer. Aim for 120–250 words unless the brief sets a different limit. Keep direct quotes verbatim and approved, otherwise paraphrase honestly.

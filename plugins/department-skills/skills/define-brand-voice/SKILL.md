@@ -15,6 +15,10 @@ For a house voice guide, recover the editorial decisions that distinguish the co
 
 If you have several independent pieces, reserve an unused passage for testing and keep enough source material to infer rules. With one approved email or one edited pair, use it now. State which channel it represents.
 
+Start with the strongest edit in the requested channel: a named owner’s instruction or a traceable approved rewrite for the same reader. Use a popular finished post as supporting evidence only. Label an authored suggestion for a new channel as a proposed treatment even when it borrows an approved fact.
+
+If an agency or contractor will use the guide, give them a portable card containing the decision, its exception and a newly written application. Keep private source text, editor names, approval notes and the comparison against the unused draft in the owner's separate working note. Do not put a source quote in the teaching example unless it is cleared for that recipient. For a mixed request, a locked complaint acknowledgment can override a house habit of naming the next person and action. Check the final card as the recipient: can they choose the correct treatment without seeing the private notes?
+
 ## Steps
 
 1. Compare each before and after line by line. Name what the edit fixed: a vaguer claim made specific, a weaker verb replaced, a missing next step added.

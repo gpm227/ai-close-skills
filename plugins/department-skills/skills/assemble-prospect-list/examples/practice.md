@@ -24,3 +24,9 @@ The output must distinguish account-level and person-level checks. A confirmed r
 Remove T4. Add a current directory explicitly stating Rowan has left Basin, while T2 still lists them there. Keep the conflicting employment evidence with both dates, exclude Rowan from current contacts, and do not transfer their former address to Lee. If the entire suppression source is unavailable, label the output a research draft pending suppression verification.
 
 For a renewal campaign, change the rule to active customers only and keep the remaining source facts. B22 now enters the company list. Jules is listed as a buyer, so B22 still has zero confirmed operations directors. A17 lacks evidence of active customer status. An account can belong on a renewal list even when there is nobody on the contact list.
+
+## Utility or billing buyer?
+
+The rule is city ownership. A city utility outsources final invoice approval to a private operator. Its verified in-house billing lead is listed beside a shared department address.
+
+**Check.** Keep the city utility and in-house lead; identify the private approval owner as context. Attach the shared address to the utility. If the campaign explicitly requires in-house final approval, the same city utility fails that gate.

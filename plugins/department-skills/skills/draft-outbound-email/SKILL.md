@@ -11,6 +11,10 @@ Use any approved project rules in `custom/draft-outbound-email.md` or the earlie
 
 ## Decide whether there is an email to write
 
+For a named recipient or active campaign, first read any authorized contact and campaign records and the latest matching email or other planned-channel thread. Check stable identity, last inbound and outbound, previous touches, and current exclusions. Read the available offer and clearance before asking the user to reassemble them. If no connection is available, use pasted material and identify the gap only where it affects the draft or release. An old campaign status can lag a reply.
+
+Keep the recipient's actual disposition attached to the output. A buyer who requested the resource gets a proposed fulfillment reply with the correct approved asset, owner, and delivery condition; stop the cold sequence. Check a promised attachment or link before representing it as available in the outgoing draft. For an automatic absence, pause and apply the team's return-date rule if supplied. Without a rule, leave resumption for the owner. An explicit opt-out takes precedence over a sales cadence. Keep individual threads separate.
+
 Apply supplied house rules, exclusions and approved opt-out/footer text. Distinguish proposed copy from actual permission to contact this person; a blank suppression field is an unknown when the campaign requires a check. Include a short do-not-send note naming any affected recipient, claim or angle. Provide alternate subjects if requested; they are alternatives for the same touch.
 
 Identify the recipient or role, the basis for contacting them, the offer and usable proof, the desired reply and the number of touches (three by default). Keep a source locator for the reason and each offer or result claim. Distinguish a posted vacancy from a measured operational problem. Confirm the proof is cleared for this channel. A real demo or an available example can support what the product does without any customer statistic.

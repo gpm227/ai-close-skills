@@ -9,6 +9,8 @@ Create a dated company and contact list from approved sources and an existing bu
 
 If the user starts with a target and no list, use the available approved directory or public source to find candidate companies. Record the query, territory and coverage. Check each candidate against the eligibility rules before looking for a person. If the source is unavailable, ask for an export or a pasted entry with company name, URL or source locator, and the facts used to qualify it. Return the exact filter the user can run. Report how many qualifying rows the sources actually support against the number requested.
 
+When a directory and CRM are available for approved read access, match the candidate company IDs to customer, open-deal and suppression records there before asking for an export. Cover the requested pages or label the list partial. Apply the owner’s account rule literally: a company can qualify while a contractor controls the buying decision. Record that split with the contact routing. Put a department mailbox on the company record unless the source explicitly assigns it to an individual.
+
 ## Qualify accounts, then identify people
 
 1. Translate the eligibility rules into reproducible source filters. Record export date, columns, join key and manual checks. Keep a stable account ID and resolve ambiguous shared domains, franchises or parent-company matches before accepting a record.

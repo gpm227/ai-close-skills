@@ -26,3 +26,7 @@ The blank log needs outcome, buyer's own words, form chosen, owner, agreed next 
 ## Edge prompt
 
 Change F1 to a cold outbound call with no prior contact and F3 to “identify the owner.” Rewrite just the opening, the first fork and the wrap-up. Stating that the buyer asked for a call now fails the test. If the person asks never to be called again, log that request and end the call.
+
+## A moved meeting and a fulfilled promise
+
+On Nov 2 the CRM shows T6 “send sample.” A Nov 3 reply says “I received it; can we review the exception field?” The original Wednesday invitation was cancelled. The calendar has an active Thursday 10:00 Pacific follow-up with the same buyer address and subject. Prepare the card. Use Thursday, open on the exception field, and ask T6’s owner to reconcile the stale task. The rep should not send the same sample again. If Thursday is also cancelled, give the background and ask which meeting to prepare for before assigning a time.

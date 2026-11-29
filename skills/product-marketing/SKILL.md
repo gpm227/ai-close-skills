@@ -2,12 +2,18 @@
 name: product-marketing
 description: "Creates or updates the shared company context that other writers and sales reps work from. Use for a new company brief, a change to approved positioning or pricing, or conflicting copies of an existing context."
 metadata:
-  version: 0.2.0
+  version: 0.3.0
 ---
 
 # Maintain company context
 
 A new writer should be able to answer three questions from the handoff: who qualifies, what they can say to that buyer, and which source or owner settles an exception. Keep this job focused on the shared record. A new positioning decision, an untested offer design or a new claims audit may need its own work before the result enters the record.
+
+## Try it on your work
+
+Bring the current positioning, the approved change and the downstream materials that still use the old guidance.
+
+> Update the reusable market brief, show what changes for each affected audience, and identify the old messages that need an owner before release.
 
 ## Bring
 
@@ -33,6 +39,12 @@ For a **new brief**, return a usable Markdown document. Include only sections th
 - Open decisions with the one source or person that could settle each; one changelog line.
 
 For an **update**, return the requested section or patch plus the version, effective date and changelog. Preserve the rest of the approved record and its history. Distinguish an approved future change from today's active state; retain units and any grandfathered population. If only a draft was requested or approval is outstanding, label it proposed. If approval and destination are already supplied, make the authorized edit once. In chat with no file access, return the Markdown itself.
+
+## Replace the old instruction where it will be reused
+
+When a change makes approved wording obsolete, identify the smallest affected unit (market, offer, buyer cohort, date, channel) and what would still be true outside it. Record the old wording, replacement, owner/source and effective date. If a specific known handoff or template still carries the old line, list its owner or destination, the affected passage, and what would confirm the update. Keep that tracking note off the contractor-facing patch when it contains private names or details.
+
+Keep the canonical edit, distribution and recipient adoption distinct. An approved patch can be ready while a previously exported brief still contains the old rule. Change a downstream copy only when that destination and action were authorized; otherwise identify it for the owner. When there is no inventory, state that distribution is unknown rather than implying every recipient has the change.
 
 ## The trap, and the check
 

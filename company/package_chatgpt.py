@@ -38,6 +38,8 @@ def setup_note(skill):
     if (skill / "RELEASE.json").is_file():
         return opening + ("Your company owns this release. Read `company/DEPLOY.md` in the private repository "
                           "for team setup, updates and rollback. Use the included `RELEASE.json` to identify the version.\n")
+    if skill.parent == ROOT / "skills":
+        return opening + "The practice case and its checks are included in this ZIP.\n"
     return opening + (
         f"[Browse the skills in this edition]({PUBLIC_EDITION}/CATALOG.md) · "
         f"[Read the deployment guide]({PUBLIC_EDITION}/company/DEPLOY.md)\n"
@@ -76,7 +78,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Verify every archive without writing")
     args = parser.parse_args()
-    skills = sorted(path.parent for path in SKILLS.glob("*/SKILL.md"))
+    skills = sorted(path.parent for directory in (SKILLS, ROOT / "skills")
+                    for path in directory.glob("*/SKILL.md"))
+    if len({p.name for p in skills}) != len(skills):
+        parser.exit(1, "Two skill directories use the same download name.\n")
     if not skills:
         parser.exit(1, "No skills found.\n")
     stale = {p.stem for p in OUTPUT.glob("*.zip")} - {p.name for p in skills}

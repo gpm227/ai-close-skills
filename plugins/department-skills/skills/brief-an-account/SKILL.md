@@ -7,6 +7,8 @@ description: "Writes a one-page brief on a target company before someone reaches
 
 Write a one-page pre-outreach brief that helps a rep ask a credible question. Use the account identity, the user's offer, target role, as-of date and supplied or authorized research sources. If the actual ask is a conversation script, build facts here and hand the brief to call preparation.
 
+For a named account, resolve the company using its domain, location or CRM ID. Read the matched open opportunity, latest buyer thread and outstanding seller task when supplied or available through approved access. Show a dated commitment, its owner and status if it changes the rep’s next move. Pick up an unanswered buyer request before proposing a fresh introduction. Keep a namesake’s activity out; ask for an identifier only if the possible matches remain consequential.
+
 ## Investigate the change
 
 - Verify entity, subsidiary and location. Capture facts with a source URL or document/line ID, evidence date and event status. “Plans to open,” “opened” and “hiring” have different implications. Keep the publication date distinct from the event date.

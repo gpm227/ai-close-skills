@@ -2,14 +2,22 @@
 name: cro
 description: "Diagnose a landing page, pricing page or form when a team asks why conversions changed, whether to edit the page or which change to test first. Use page evidence and funnel data to separate a page problem from traffic mix, tracking or downstream qualification."
 metadata:
-  version: 0.2.0
+  version: 0.3.0
 ---
 
 # Diagnose a page conversion change
 
 Give the operator one action this week and enough evidence to see why it comes first. The action can be fixing measurement, repairing a reproducible defect, or testing a page change.
 
+## Try it on your work
+
+Bring the page or capture, the intended conversion, and comparable traffic and outcome counts. Include booking or CRM receipts if a tracking issue is suspected.
+
+> Investigate this conversion change. Reconcile recorded events to completed actions, identify which visitors can be compared and give the owner one next step.
+
 ## Bring
+
+When a page URL or analytics property is supplied, inspect the accessible page, CTA destination and available funnel report before requesting an export. Check whether a successful action can be observed end to end with the available read-only evidence. Distinguish an analytics submit event from a server receipt or confirmed CRM item. A repeated event ID belongs to one submission. If a receipt proves completion while the analytics event is missing, repair measurement before proposing a page rewrite.
 
 Read the supplied page or capture, traffic source, intended next step and business outcome. With only a page, provide design observations and a measurement plan. A conversion impact estimate requires data.
 
@@ -42,6 +50,8 @@ An unchanged landing page generates qualified leads. The sales team has 14 days 
 October recorded 90/1,000 (9%) and mature November recorded 59/1,000 (5.9%). On common groups the old rates weighted by November traffic give (300 × 10% + 500 × 5%) / 800 = 6.875%, exactly the observed 55/800. Agency contributed 4/200; its earlier rate is unknown. Keep the page in place, have revenue operations break out the agency cohort, and read the pending group on December 10 after all November 25 arrivals have had 14 full days.
 
 Change the case: If search qualified 8 of its 300 mature visitors, its rate fell from 10% to 2.67%. Inspect acquisition and CRM assignment within that group before selecting a page change.
+
+[Practice with missing and duplicated conversion events](examples/practice.md).
 
 ## Company hooks
 

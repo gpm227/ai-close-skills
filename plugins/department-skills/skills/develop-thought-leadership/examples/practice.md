@@ -35,3 +35,9 @@ Before assigning another approver, ask the person holding the file what they nee
 ## Second request
 
 “Five leaders repeated the same published story. Can we write that five studios independently confirmed the problem?” Expected: follow all mentions to the common source, count one account, retain attribution and request independent evidence for any broader claim.
+
+## A change in who did the work
+
+A studio introduced a red sign-off sticker at the same time that senior editors took over expedited projects. Late proofs fell from six among 30 jobs to two among 30. A partner asks you to credit the sticker.
+
+**Decision.** The count fell, but either the staffing change or the sticker could explain it. Ask the studio to compare jobs of similar urgency handled by the same editor tier with and without the sticker. A defensible recommendation today is to record the reviewer and deadline with each proof. If no same-tier comparison is possible, hold the causal thesis; the owner can still publish the narrower account of what changed.

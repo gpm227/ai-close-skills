@@ -1,0 +1,27 @@
+{
+  "company": "Pine Stitch",
+  "audience": "Internal repairs coordinators",
+  "positioning": "The repair desk checks stitching from a photo.",
+  "status": "draft",
+  "decision": "One approved repair reply; guide inferred for this surface only.",
+  "sources": [
+    {
+      "id": "P1",
+      "locator": "Approved repair reply, sentence 1",
+      "clearance": "internal",
+      "excerpt": "Send a seam photo so our repair desk can check the stitching."
+    }
+  ],
+  "voice": [
+    {
+      "rule": "Name the image the customer supplies and what the desk checks.",
+      "before": "We can help.",
+      "after": "Please send a seam photo for our repair desk to check.",
+      "refs": [
+        "P1"
+      ]
+    }
+  ],
+  "visual": [],
+  "sheet": null
+}

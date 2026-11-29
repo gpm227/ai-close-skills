@@ -23,3 +23,7 @@ Fictional repair co-op, approved edits for customer updates. The pairs are disti
 ## Boundary test
 
 A service lawyer requires the exact capitalized phrase “Inspection in Progress” on the warranty portal. Keep it intact there. A copied occurrence of E1 in a newsletter is still one editorial decision. Neither piece changes the evidence count for the service-update rule.
+
+## Try the agency handoff
+
+Take the E1–E2 rule to an external copywriter who may use the rule but cannot see client names, source wording or job tickets. Deliver a card with an invented, accurate teaching example. Keep the holdout, E1–E3 and editor notes private. Check the card alone: it should say who is checking what and what triggers the update, without copying Mina, Omar or an internal ticket.

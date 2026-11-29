@@ -48,7 +48,7 @@ Bring visits, form starts and submissions for each period, split by traffic sour
 
 ## Install
 
-**ChatGPT.** Open the [skill directory](SKILLS.md) and choose a job. If it has a Markdown file, attach that file and your material in a fresh chat. If it has a ZIP, upload it through Skills in a supported workspace, or unzip it and attach the instructions and any supporting files the job needs. [ChatGPT setup](company/DEPLOY.md#run-one-job-in-chatgpt)
+**ChatGPT.** Open the [skill directory](SKILLS.md) and choose a job. All 39 jobs have a standalone ZIP. Upload it through Skills in a supported workspace, or unzip it and attach the instructions and any supporting files the job needs. [ChatGPT setup](company/DEPLOY.md#run-one-job-in-chatgpt)
 
 **Claude Code.** Add the marketplace once. The first plugin includes the 36 department skills. The second adds three skills for maintaining a company brief, preparing a sales playbook and diagnosing a conversion drop.
 

@@ -45,3 +45,9 @@ Keep the same files and change the size rule to **all company sites**, with at l
 | H | 3 nationwide, D8 ¶1, 6 May | National total; Colorado depot count unknown | Needs evidence. Ask how many active depots operate in Colorado. A headquarters may not be a depot. |
 
 The eligible-only file has one ID, G. No site CSV is created. In both rows the distinct sites personally inspected, roster completeness and duplicate checks are unavailable. If G had said “including three Colorado depots” in a partial listing, treat three as a lower bound; a fourth would break the ceiling.
+
+## Two observations of one site
+
+In a single approved snapshot with stable account A/site S, one row has a blank state and another has CO. Qualify a complete, cleared account requiring exactly one CO site. Reverse the rows, then replace the blank with AZ.
+
+**Check.** Either blank/CO order yields one eligible account, one distinct site, one repeated row and both locators. CO/AZ is a source conflict; return its row and produce no exports.

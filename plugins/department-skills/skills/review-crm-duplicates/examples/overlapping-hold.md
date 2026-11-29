@@ -1,0 +1,7 @@
+# A clean pair touches a consent hold
+
+> Review people, not companies. Staff numbers are unique within each hospital only. Keep the open-contract record. Consent conflicts go to Val; CRM identity decisions go to Kai. A1 Green/7, Ali Han, ali@green.example, open contract L1, opted in. A2 Green/7, Ali Han, ALI@green.example, phone +15550101, opted in. A3 Green/no staff ID, A. Han, same phone as A2, opted out. A4 Metro/7, Ota Miles, ota@metro.example, no phone. No other linking fields exist. Produce pair decisions, dependencies, unique counts and field changes the operator can authorize now.
+
+A1/A2 has strong evidence for the same person. A2/A3 is a candidate by phone and its identity and suppression are unresolved. A1/A3 has no direct key. Hold retirement of A2 and the proposed phone transfer. Keep suppression on A3 and hold outreach to the unresolved identity pending Val's disposition. Metro/7 is unrelated to Green/7. Four rows: three investigated, one identified and unmatched. Two candidate pairs, zero executable retirements.
+
+Changed input: Kai establishes from an authoritative person registry that A3 is a different person with a recycled phone. Preserve A3's suppression and keep A2/A3 apart. A1 can now be the proposed survivor of A1/A2 under L1, but the shared phone still needs current ownership verification before transfer. Reconcile original activity and source IDs before any application.

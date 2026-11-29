@@ -29,3 +29,7 @@ Print is on hold. The web copy is ready against the supplied form specification.
 ## Boundary test
 
 If the owner supplies an approved public claim with the exact words “24 hours after parts arrive,” it still does not substantiate the unqualified locked heading. Keep the print hold, do not alter its text without release authority, and do not hold the unrelated web copy.
+
+## Review a counterproof
+
+Suppose the designer fixes the mobile button but the shared component changes the previously cleared desktop button to “Book now.” Record mobile as corrected and desktop as regressed. Restore its previously cleared request wording in the paste-ready sheet. Verify both on the next export; do not mark deployment or the owner’s visual approval complete.

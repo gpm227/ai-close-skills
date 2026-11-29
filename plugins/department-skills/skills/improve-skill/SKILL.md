@@ -13,6 +13,8 @@ Start with the original request, its disappointing answer, what should have happ
 4. Give the owner the exact proposed replacement and where it belongs, old and proposed behavior side by side, revision identifiers, results of each test and any untested criteria. For a shared release, put this in the private change request. A personal owner can keep the same evidence beside the two instruction copies. If only the checker failed, propose its correction and tests instead. A hand-written example or an unrun plan supports a candidate, not a verified fix.
 5. The owner decides release. After applying the change, verify which version a fresh session serves, repeat the check and record actual behavior. Use a second person when available; a solo owner can run this check and label it self-verified. Record any later business outcome separately. Keep the last good text so the owner can restore it if the new rule regresses.
 
+When the reviewer rule derives a decision from a displayed figure, inspect the underlying decision value and rounding order. Test a known-good output the old checker rejected **and a deliberately wrong output it accepted**. A patch that accepts every output can appear to fix only the first case. [Run a complete price-alert evaluator differential](examples/evaluator-differential.md).
+
 [Distinguish a broken evaluator from a broken skill](examples/practice.md).
 
 ## Try it on your work

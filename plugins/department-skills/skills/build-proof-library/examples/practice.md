@@ -25,3 +25,7 @@ The proposed blanket time-saving headline has no approved row. The eight tasks w
 ## A withdrawal applies to one destination
 
 The same exact quote appears on a landing page and in a private reseller deck. Its owner revokes the landing-page grant and explicitly keeps the deck grant through December 31. Preserve a single claim ID and the previous grant. Give the landing-page owner a pending removal ticket with the page location and required verification. The deck owner can keep the exact approved words in the private deck through the existing expiry. The public paste-ready handoff omits the quote and contains no ticket text.
+
+## Pool counts before approving a headline
+
+Run the included [count fixture](rate-counts.csv) with the rate checker. Row A goes from 1/4 to 10/20, B from 16/20 to 4/4. The two groups do not overlap. Both improve, while the pooled rate drops from 17/24 (70.83%) to 14/24 (58.33%), a 12.50 percentage-point decrease. If permission allows combined anonymous counts only, “In this comparison, recorded completions were 17 of 24 before and 14 of 24 after” can travel; group details and computed rates cannot. If the two groups may overlap, hold the pooled result and request a deduplicated denominator.

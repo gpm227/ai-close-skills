@@ -21,3 +21,7 @@ A1, owner-supplied action: email `workshops@example.org` to request dates. No se
 ## Second request
 
 “A buyer needs A4. Their approved flyer has no price, no logo rights and a contact form that only accepts callback requests.” Expected: use A4 print size, omit the uncleared logo, state the authorized pricing process only if supplied and label the request as a callback. Ask for the actual destination if missing. Verify page fit again because a Letter result does not settle the A4 layout.
+
+## Change the decision
+
+A buyer choosing between two cable clips supplies approved equal-scale cross-sections and a ruler, plus mounting-hole positions. Start the new one-sheet on the shared datum and label both dimensions. Cover the headline and company name on the print export; the buyer should still be able to say which clip aligns with the supplied mounting points. Preserve the ruler and dimensional qualifier. A new working proof with readable measurements still awaits the owner’s response to this actual export.

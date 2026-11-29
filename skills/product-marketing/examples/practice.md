@@ -15,3 +15,7 @@ v3 · May 12 · Owner: Jules
 ## Competing copies
 
 Now supply two v2 copies with incompatible current yard rules, different owners and no approval or supersession history. The bulletin covers North Yard but does not identify the previous current yard. Return the supported June 1 renewal rule as a proposed patch. Identify the competing v2s and ask which approved record governs East Yard. Do not assign v3 while the predecessor remains unknown.
+
+## A corrected claim still exists in a writer's copy
+
+A signed West-region update replaces “Reserve a visit” with “Request a visit” on March 1. The East booking page keeps its existing wording. An external writer has the old, two-region brief. Return only the approved regional patch for the writer. In a separate owner note, retire the old West line and identify the writer's copy for replacement. Keep East intact. Mark the handoff pending until its owner verifies the corrected West text. A local file edit alone cannot confirm adoption.

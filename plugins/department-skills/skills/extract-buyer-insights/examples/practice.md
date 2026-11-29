@@ -20,3 +20,7 @@ B asked who can see history (C3/L14); it is an access question, not proof of abs
 ## Edge prompt
 
 Remove the account mapping from C2. Do not count C2 as a new account. Show its unattributed evidence separately while preserving the count supported by identified accounts. If an excerpt is only a note without verbatim wording, report the note and its locator without quotation marks.
+
+## Change over time
+
+Two February interviews from the same account describe manual intake. Its June transcript says the team switched to a shared queue in May. A second account confirms manual intake in June. A June-only finding is one of two accounts using manual intake. The first account supplies historical evidence and a dated counterexample.

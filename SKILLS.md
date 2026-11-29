@@ -1,6 +1,6 @@
 # Find a skill
 
-Pick the question closest to yours. Each row shows what to bring and what you’ll get back. For a ZIP, follow the [ChatGPT setup guide](company/DEPLOY.md#run-one-job-in-chatgpt). For a Markdown file, attach it to a chat with your material.
+Pick the question closest to yours. Each row shows what to bring and what you’ll get back. Every download contains the instructions and required local resources. Follow the [ChatGPT setup guide](company/DEPLOY.md#run-one-job-in-chatgpt).
 
 [Sales](#sales) · [Marketing](#marketing) · [Operations](#operations) · [Reporting](#reporting) · [Analytics](#analytics)
 
@@ -14,7 +14,7 @@ Pick the question closest to yours. Each row shows what to bring and what you’
 | [Build a prospect list](plugins/department-skills/skills/assemble-prospect-list/SKILL.md) | The kinds of companies and roles you want, the intended use and a directory, account list or public research scope. | Linked company and contact tables with source-backed records | [Download](chatgpt/assemble-prospect-list.zip?raw=true) |
 | [Brief an account before outreach](plugins/department-skills/skills/brief-an-account/SKILL.md) | A company name or website, your offer and the reason you are considering outreach. | A sourced account brief with the event, responsible role and an opening question or reason to hold | [Download](chatgpt/brief-an-account.zip?raw=true) |
 | [Prepare a sales call](plugins/department-skills/skills/prepare-sales-call/SKILL.md) | Who is on the call, what you want to learn or agree, and any account or conversation notes. | A call card built from the buyer’s agenda and current account evidence | [Download](chatgpt/prepare-sales-call.zip?raw=true) |
-| [Build an objection playbook](skills/sales-enablement/SKILL.md) | Deal stage, call notes, objections and approved proof | Buyer objections, speakable answers, approved proof and missing sales materials | [Get the instructions](skills/sales-enablement/SKILL.md?raw=true) |
+| [Build an objection playbook](skills/sales-enablement/SKILL.md) | Deal stage, call notes, objections and approved proof | Buyer objections, speakable answers, approved proof and missing sales materials | [Download](chatgpt/sales-enablement.zip?raw=true) |
 | [Build a sales presentation](plugins/department-skills/skills/build-sales-deck/SKILL.md) | The buyer, the decision you want from the meeting and your offer or supporting notes. | A buyer decision deck or slide manuscript with speaker notes | [Download](chatgpt/build-sales-deck.zip?raw=true) |
 | [Draft or revise a cold email sequence](plugins/department-skills/skills/draft-outbound-email/SKILL.md) | An offer, the recipient’s role or responsibility and the next step you want. Add a relevant trigger if available. | A first email and follow-ups with the reason to write, source notes and stop conditions | [Download](chatgpt/draft-outbound-email.zip?raw=true) |
 | [Draft LinkedIn outreach](plugins/department-skills/skills/draft-linkedin-outreach/SKILL.md) | A recipient, a relevant public or supplied fact, your offer and the relationship or connection status. | Connection or follow-up drafts with the reason to contact this person and its source | [Download](chatgpt/draft-linkedin-outreach.zip?raw=true) |
@@ -25,7 +25,7 @@ Pick the question closest to yours. Each row shows what to bring and what you’
 
 | Skill | Bring | What you get | Get the file |
 | --- | --- | --- | --- |
-| [Build a company brief](skills/product-marketing/SKILL.md) | Your website, deck, pricing or customer notes | An approved brief covering buyers, offers, proof and language | [Get the instructions](skills/product-marketing/SKILL.md?raw=true) |
+| [Build a company brief](skills/product-marketing/SKILL.md) | Your website, deck, pricing or customer notes | An approved brief covering buyers, offers, proof and language | [Download](chatgpt/product-marketing.zip?raw=true) |
 | [Define the brand](plugins/department-skills/skills/define-brand-positioning/SKILL.md) | What the company sells and who uses it. Add real buyer language or alternatives if available. | Positioning, buyer alternatives and evidence for the difference | [Download](chatgpt/define-brand-positioning.zip?raw=true) |
 | [Build a brand system](plugins/department-skills/skills/build-brand-system/SKILL.md) | A deck, website, capture or approved piece of writing, plus the intended reader. | An editable, sourced brand guide with open owner decisions | [Download](chatgpt/build-brand-system.zip?raw=true) |
 | [Define brand voice and adapt it by channel](plugins/department-skills/skills/define-brand-voice/SKILL.md) | One or more pieces of approved writing. Add an editorial correction or audience note if available. | Voice rules and before-and-after examples, with confidence limits | [Download](chatgpt/define-brand-voice.zip?raw=true) |
@@ -63,7 +63,7 @@ Pick the question closest to yours. Each row shows what to bring and what you’
 | Skill | Bring | What you get | Get the file |
 | --- | --- | --- | --- |
 | [Diagnose campaign results](plugins/department-skills/skills/diagnose-campaign-results/SKILL.md) | Campaign counts or an event export. Include dates and recipient or account IDs when available. | Funnel counts by signal when tagged, from delivery to qualified meetings when recorded | [Download](chatgpt/diagnose-campaign-results.zip?raw=true) |
-| [Find where visitors drop out](skills/cro/SKILL.md) | Page or form, counts at each step, dates and traffic sources | The first change to test, its metric and what would make you reverse it | [Get the instructions](skills/cro/SKILL.md?raw=true) |
+| [Find where visitors drop out](skills/cro/SKILL.md) | Page or form, counts at each step, dates and traffic sources | The first change to test, its metric and what would make you reverse it | [Download](chatgpt/cro.zip?raw=true) |
 | [Extract buyer insights from calls](plugins/department-skills/skills/extract-buyer-insights/SKILL.md) | Call transcripts or notes with speakers identified where possible, plus the decision the findings should inform. | Buyer evidence by call, counterexamples and sample limits | [Download](chatgpt/extract-buyer-insights.zip?raw=true) |
 | [Plan an outbound campaign](plugins/department-skills/skills/plan-outbound-test/SKILL.md) | The audience, offer, outreach capacity and result you want to measure. | A pilot or comparison with account assignments, a decision rule and meeting qualification criteria | [Download](chatgpt/plan-outbound-test.zip?raw=true) |
 | [Extract a table from public pages](plugins/department-skills/skills/extract-site-data/SKILL.md) | The public pages or saved captures, the fields you need and what one output row should represent. | A sourced CSV and an account of missing or conflicting fields | [Download](chatgpt/extract-site-data.zip?raw=true) |

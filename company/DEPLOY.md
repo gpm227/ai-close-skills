@@ -2,9 +2,9 @@
 
 Choose a job in **Sales, Marketing, Operations, Reporting or Analytics**. Bring a file you already use, such as two vendor quotes, daily order counts or notes from your last customer call. [Browse all skills](https://github.com/gpm227/ai-close-skills/blob/main/SKILLS.md)
 
-Start in ChatGPT. If the skill has a ZIP, use the [download catalog](../CATALOG.md) and follow the steps below. For a Markdown download, attach the file and your inputs in a fresh chat. You can keep an approved company brief and house rules in a private project for repeat jobs.
+Start in ChatGPT. Use the ZIP for your job and follow the steps below. The [department download catalog](../CATALOG.md) lists the 36 department packages. You can keep an approved company brief and house rules in a private project for repeat jobs.
 
-The company installer below packages the 36 department skills. For the three additional skills distributed as Markdown or through Claude, see the [installation instructions](https://github.com/gpm227/ai-close-skills#install).
+The company installer below packages the 36 department skills. For the three companion downloads available individually or through Claude, see the [installation instructions](https://github.com/gpm227/ai-close-skills#install).
 
 | What you need | Where to work | What to keep |
 | --- | --- | --- |

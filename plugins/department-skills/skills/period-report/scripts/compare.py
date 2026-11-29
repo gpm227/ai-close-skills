@@ -8,7 +8,10 @@ from fractions import Fraction
 from pathlib import Path
 
 
-def compare(path, metric, cutoff, unit_column=None, date_column="date", date_format="iso"):
+def compare(path, metric, cutoff, unit_column=None, date_column="date", date_format="iso",
+            scope_column=None, scope_value=None):
+    if (scope_column is None) != (scope_value is None) or scope_value == "":
+        raise ValueError("Supply both a scope column and a nonempty scope value")
     start = cutoff.replace(day=1)
     if start == date.min:
         raise ValueError("The date range has no representable previous month")
@@ -21,7 +24,7 @@ def compare(path, metric, cutoff, unit_column=None, date_column="date", date_for
     with path.open(encoding="utf-8-sig", newline="") as source:
         rows = csv.DictReader(source, strict=True)
         headers = rows.fieldnames or []
-        required = [date_column, metric] + ([unit_column] if unit_column is not None else [])
+        required = [date_column, metric] + [key for key in (unit_column, scope_column) if key is not None]
         if len(set(required)) != len(required) or any(headers.count(key) != 1 for key in required):
             raise ValueError("Specify distinct, unambiguous date, metric and optional unit columns")
         for row in rows:
@@ -36,6 +39,12 @@ def compare(path, metric, cutoff, unit_column=None, date_column="date", date_for
                 raise ValueError(f"Invalid date on line {line}") from error
             if not any(left <= day <= right for left, right in windows):
                 continue
+            if scope_column:
+                scope = (row[scope_column] or "").strip()
+                if not scope:
+                    raise ValueError(f"Missing {scope_column} on line {line}; cannot assign the daily total")
+                if scope != scope_value:
+                    continue
             if day in values:
                 raise ValueError(f"Duplicate daily total for {day}")
             if None in row or not row[metric]:
@@ -99,9 +108,11 @@ if __name__ == "__main__":
     parser.add_argument("--date-column", default="date", help="Exact header of the local reporting date")
     parser.add_argument("--date-format", default="iso", choices=("iso", "%m/%d/%Y", "%d/%m/%Y"),
                         help="Use the date order documented by the source export")
+    parser.add_argument("--scope-column", help="Column identifying the requested reporting population")
+    parser.add_argument("--scope-value", help="Exact scope to retain within both windows")
     args = parser.parse_args()
     try:
         print(render(compare(args.daily, args.metric, args.cutoff, args.unit_column,
-                             args.date_column, args.date_format)))
+                             args.date_column, args.date_format, args.scope_column, args.scope_value)))
     except (OSError, ValueError, DecimalException, csv.Error) as exc:
         parser.exit(1, f"Cannot compare: {exc}\n")

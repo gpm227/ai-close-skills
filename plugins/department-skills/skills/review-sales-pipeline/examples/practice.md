@@ -50,3 +50,7 @@ No arithmetic residual: 120 + 30 + 15 − 70 − 10 = 85. D4's reason is unresol
 | O-9 | D | Proposal | 0 | Jo | Oct 2 scoping |
 
 Proposal has three distinct open deals. Two have amounts on record, totaling USD 40,000. O-8's missing amount makes the full stage value unknown. O-7's two contact rows refer to one USD 40,000 opportunity. O-9 has a recorded zero. At today's meeting ask Jin to confirm O-8's value and identify a next action and date. This snapshot supports that decision without making a claim about pipeline growth.
+
+## Today’s CRM values after a historical cutoff
+
+Nov 30 at 17:00 UTC is the cutoff. H1 was open at 6,000 USD then; it closed lost on Dec 1. H2 was open at cutoff, but the owner replaced its amount on Dec 2 and the prior amount is unavailable. Today's H2 shows 5,000 USD. A third open H3 (2,000 USD) was created Dec 1. Only H2 and H3 are open today. Return the historical count and known subtotal, today's balance and a comparable bridge. The cutoff had two open deals, 6,000 known and one unknown; today has 7,000. Comparable H1/H3 opens at 6,000, loses 6,000 and enters 2,000 to close at 2,000. Reconcile to 7,000 with H2’s current 5,000 separately. The full change remains unknown.

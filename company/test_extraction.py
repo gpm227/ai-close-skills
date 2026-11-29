@@ -95,6 +95,23 @@ class PackagedExtractionTest(unittest.TestCase):
         self.assertEqual(audit["conflicts"], [])
         self.assertEqual(audit["repeated_key_observations"], 1)
 
+    def test_snapshot_age_remains_traceable(self):
+        document = json.loads(self.example.read_text())
+        page = document["pages"][0]
+        page.update(snapshot_file="archive.html", capture_date="2025-01-06")
+        source = self.workspace / "archived.json"
+        source.write_text(json.dumps(document))
+        result = self.run_export(source)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        audit = json.loads((self.output / "coverage.json").read_text())
+        self.assertEqual(audit["pages"][0]["capture_date"], "2025-01-06")
+        row = audit["retained_sources"][0]
+        self.assertEqual((row["capture_date"], row["observed_date"]),
+                         ("2025-01-06", "2026-06-12"))
+        page["capture_date"] = "yesterday"
+        source.write_text(json.dumps(document))
+        self.assertNotEqual(self.run_export(source).returncode, 0)
+
     def test_unread_page_cannot_supply_records(self):
         document = json.loads(self.example.read_text(encoding="utf-8"))
         document["pages"][2]["rows"] = [{"id": "B4", "name": "Unobserved branch"}]

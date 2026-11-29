@@ -28,3 +28,7 @@ Each slide supplies a source, a distinct spoken note and a plausible question. V
 ## Edge prompt
 
 The science team withdraws D2 before the meeting. Show how the decision argument and speaker notes change. The pilot and fee remain supported by D1/D3; the number and all claims that rely on it must disappear. Keep any proposed measure of success clearly provisional.
+
+## The buyer forwards the editable source
+
+The director asks for a deck to forward along with its editable file. A seller note says “The buyer may double the budget”; the owner marks it internal only. The approved test scope and schedule are public to this buyer. Put the decision and supported schedule in the buyer version. Keep coaching and the seller estimate out of its notes, hidden slides, HTML, comments and metadata. Open the saved source as well as the PDF to check. If everyone receiving a second internal copy is cleared, supply the separate rep notes there.
