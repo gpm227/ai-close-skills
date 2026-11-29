@@ -13,11 +13,11 @@ The source cards describe a fictional launch. Run the request with the input bef
 
 ## Decision key
 
-Recommend district bakery operators **with an obtainable weekly dispatch CSV and a path to an approval decision this month**. M1 is a delivery constraint. M2 supplies evidence for feasibility, the 30-day priority and one buyer's roles. An operator provides the file. Only one observed finance director agreed to decide. Scope that observation to its account. Four sites by itself proves nothing.
+Recommend district bakery operators **with an obtainable weekly dispatch CSV and a path to an approval decision this month**. M1 is a delivery constraint. M2 supplies evidence for feasibility, the 30-day priority and one buyer's roles. An operator provides the file. Only one observed finance director agreed to decide. Scope that observation to its account. M2 does not identify whether the finance director represents either operator that supplied a CSV. Ask for that link. Size and ownership are outside the entry rule.
 
 | Segment | Disposition | What would change it |
 | --- | --- | --- |
-| Bakeries | Pursue the observed candidate and qualify similar accounts | No usable export or owner available for the targeted start |
+| Bakeries | Start with the interviewed bakeries; match the file and decision to the same operator before naming a pilot-ready account | No usable export or owner available for the targeted start |
 | Depots | Defer the integration-dependent prospects | A prospect agrees to a CSV pilot and identifies its sponsor |
 | Catering | Research | Obtain a dispatch sample and an interview with the approval owner |
 

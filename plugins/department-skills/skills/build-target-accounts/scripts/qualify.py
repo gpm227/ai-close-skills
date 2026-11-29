@@ -9,13 +9,27 @@ from pathlib import Path
 
 def read_rows(path, required):
     with path.open(encoding="utf-8-sig", newline="") as source:
-        reader = csv.DictReader(source)
-        if not reader.fieldnames or len(set(reader.fieldnames)) != len(reader.fieldnames) or not required.issubset(reader.fieldnames):
-            raise ValueError(f"{path.name}: expected unique headers including {sorted(required)}")
-        for line, row in enumerate(reader, 2):
-            if None in row or None in row.values() or not row["account_id"].strip():
-                raise ValueError(f"{path.name} row {line}: incomplete or misaligned record")
-            yield line, {key: value.strip() for key, value in row.items()}
+        reader = csv.reader(source, strict=True)
+        line = 1
+        try:
+            header = next(reader, [])
+            if len(set(header)) != len(header) or not required.issubset(header):
+                raise ValueError(f"{path.name}: expected unique headers including {sorted(required)}")
+            while True:
+                line = reader.line_num + 1
+                values = next(reader, None)
+                if values is None:
+                    break
+                if not values:
+                    continue
+                if len(values) != len(header):
+                    raise ValueError(f"{path.name} row {line}: incomplete or misaligned record")
+                row = {key: value.strip() for key, value in zip(header, values)}
+                if not row["account_id"]:
+                    raise ValueError(f"{path.name} row {line}: missing account ID")
+                yield line, row
+        except csv.Error as error:
+            raise ValueError(f"{path.name} row {line}: malformed CSV ({error}); re-export or repair the record") from error
 
 
 def run(args):
@@ -67,14 +81,19 @@ def run(args):
             reason = "Complete roster below minimum"
         elif complete and local == 0 and not unknown_states:
             reason = "No site in territory"
-        elif account["excluded"] == "unknown":
-            verdict, reason = "needs evidence", "Verify suppression against the approved list"
-        elif not complete:
-            verdict, reason = "needs evidence", "Obtain complete site roster to establish upper bound"
-        elif local == 0 or observed < args.minimum or upper > args.maximum:
-            verdict, reason = "needs evidence", "Resolve missing site geography"
         else:
-            verdict, reason = "eligible", "Verified territory presence and size within range"
+            checks = []
+            if account["excluded"] == "unknown":
+                checks.append("Verify outstanding exclusions against the approved sources")
+            if not complete:
+                checks.append("Obtain complete site roster to bound the qualifying count")
+            unresolved_territory_count = args.scope == "territory" and (observed < args.minimum or upper > args.maximum)
+            if unknown_states and (local == 0 or unresolved_territory_count):
+                checks.append("Resolve missing site geography")
+            if checks:
+                verdict, reason = "needs evidence", "; ".join(checks)
+            else:
+                verdict, reason = "eligible", "Verified territory presence and size within range"
         evidence = f"{args.accounts.name} row {line}"
         if refs[key]:
             evidence += f"; {args.sites.name} rows " + ",".join(refs[key])

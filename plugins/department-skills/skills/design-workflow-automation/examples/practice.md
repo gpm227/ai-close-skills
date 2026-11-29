@@ -26,3 +26,7 @@ Owner: sales operations. Transient CRM failures: retry with bounded backoff, e.g
 ## Different case
 
 “The CRM can only append tasks, cannot search them, and timed out after writing. May we replay?” Return the event's ambiguous status and stop the task replay. Ask the destination owner for a receipt or a safe idempotent interface. Retrying an unobservable non-idempotent effect can duplicate it. The spec may be delivered now; this effect remains blocked for automatic recovery.
+
+## When the source reuses an event ID
+
+Two deliveries of form-A/E2 carry the same contact and sequence, but different email values. Preserve the original and conflicting values for the source owner. Hold pending effects on E2; report any contact update or task receipt already recorded. A later arrival timestamp by itself is harmless retry metadata. A redelivery with identical business content can resume an unfinished idempotent task against its existing key.

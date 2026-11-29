@@ -1,6 +1,6 @@
 # Marketing roadmap
 
-53 marketing jobs. Six are available today. [Browse all five areas of the library](SKILLS.md). Every skill follows the [house contract](docs/SKILL-TEMPLATE.md): bring, what comes back, the trap, the check, and where your house rules hook in.
+50 marketing jobs. Three ship in this plugin. The department catalog also covers page copy, offers and email sequences. [Browse all five areas of the library](SKILLS.md). Every skill follows the [house contract](docs/SKILL-TEMPLATE.md): bring, what comes back, the trap, the check, and where your house rules hook in.
 
 Status: **ready** ships in this release. **Next** is the following batch. **Mapped** is named, scoped and unbuilt.
 
@@ -24,7 +24,6 @@ Status: **ready** ships in this release. **Next** is the following batch. **Mapp
 
 | Skill | Job | Status |
 | --- | --- | --- |
-| [copywriting](skills/copywriting/SKILL.md) | Write or rewrite page copy, with a claims ledger | ready |
 | copy-editing | Tighten finished copy without changing its argument | Next |
 | content-strategy | Decide what to publish, for whom, and why | Next |
 | emails | Lifecycle and campaign email, not cold outreach | Next |
@@ -50,7 +49,6 @@ Status: **ready** ships in this release. **Next** is the following batch. **Mapp
 
 | Skill | Job | Status |
 | --- | --- | --- |
-| [offers](skills/offers/SKILL.md) | Package what is sold, including what is excluded | ready |
 | pricing | Set the plan structure and the price | Next |
 | lead-magnets | Build something worth an email address | Mapped |
 | free-tools | Scope a tool that earns its build cost | Mapped |
@@ -69,7 +67,6 @@ Status: **ready** ships in this release. **Next** is the following batch. **Mapp
 | aso | App store listing and screenshots | Mapped |
 | ads | Paid search and social, budget to read-out | Next |
 | ad-creative | Concepts and copy for paid placements | Mapped |
-| [cold-email](skills/cold-email/SKILL.md) | Outreach with one verifiable reason and one ask | ready |
 | prospecting | Build the list before writing a word | Mapped |
 | influencer-marketing | Brief creators without buying fake enthusiasm | Mapped |
 | community-marketing | Build a place people return to | Mapped |
@@ -104,6 +101,8 @@ Where a job needs analysis rather than production, the AI Close department libra
 | Prospect list assembly | [Build a prospect list](plugins/department-skills/skills/assemble-prospect-list/SKILL.md) |
 | Buyer insights from calls | [Extract buyer insights from calls](plugins/department-skills/skills/extract-buyer-insights/SKILL.md) |
 | Outbound replies | [Triage sales replies](plugins/department-skills/skills/triage-sales-replies/SKILL.md) |
-| Offer substantiation | [Build an offer from evidence](plugins/department-skills/skills/substantiate-offer/SKILL.md) |
+| Page copy | [Write conversion copy](plugins/department-skills/skills/write-conversion-copy/SKILL.md) |
+| Email sequences | [Draft or revise an outbound email sequence](plugins/department-skills/skills/draft-outbound-email/SKILL.md) |
+| Offer design and substantiation | [Build an offer from evidence](plugins/department-skills/skills/substantiate-offer/SKILL.md) |
 | Automation diagnosis | [Diagnose a failed GTM automation](plugins/department-skills/skills/diagnose-workflow-failure/SKILL.md) |
 | Sales call preparation | [Prepare a sales call](plugins/department-skills/skills/prepare-sales-call/SKILL.md) |

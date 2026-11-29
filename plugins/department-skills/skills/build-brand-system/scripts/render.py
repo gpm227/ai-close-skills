@@ -270,7 +270,6 @@ def render(data, folder):
         guide.append("</ul></section>")
 
     if sheet is None:
-        require(data["status"] == "draft", "A guide-only result requires draft status")
         guide.append("<p>Guide only. No buyer-facing copy or design handoff has been produced.</p>")
         return {"guide.html": page("Brand guide", "".join(guide)),
                 "voice-brief.md": "\n\n".join(brief) + "\n"}

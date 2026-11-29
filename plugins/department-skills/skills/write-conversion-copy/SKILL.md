@@ -1,11 +1,19 @@
 ---
 name: write-conversion-copy
-description: "Writes landing page copy for a specific audience and offer, using only claims you can back and a button that does what it says. Use for landing pages, sales pages, homepage copy, ad landing pages, or \"write the page for this offer.\""
+description: "Writes or revises commercial page copy, from a single button to a landing page, homepage, pricing or feature page. Use for a visitor decision, a page rewrite or a scoped headline edit."
 ---
 
 # Write conversion copy
 
 Use when a visitor has one commercial decision to make on a landing or product page. Identify the audience, entry source or ad promise, offer, eligibility, proof and permissions, approved voice examples and exact next screen. If the destination is unavailable, draft the supported page and ask one specific question about the unresolved CTA.
+
+Use any approved project rules in `custom/write-conversion-copy.md` or the earlier `custom/copywriting.md` when present. If both apply and conflict, ask which rule governs the affected decision.
+
+## Choose the scope before drafting
+
+- For a new page, identify the decision that placement serves. A pricing page helps the visitor choose a plan and recognize disqualifying limits. A homepage may need distinct paths for a buyer ready to act and a visitor still investigating. A feature page connects a task to a demonstrable capability. A company description for a directory or About section belongs with approved brand copy.
+- For an existing draft, distinguish the author's deliberate wording and argument from a claim or journey that fails the brief. Keep the approved voice, locked text and sections outside the requested edit. For a point edit, give the designer only the changed strings by placement. If unchanged context contains a material contradiction, flag it in the editor note. Give alternatives only when they help the requested decision.
+- Use supplied company context, earlier test results, house rules and cleared proof where available. A missing context file need not delay an edit the brief already supports.
 
 ## Build the visitor's path
 
@@ -13,7 +21,7 @@ Start with the actual interaction. Write down what a visitor clicks, what immedi
 
 Build the headline around the offer and its mechanism. Use a supporting line only when it adds a buyer, condition, mechanism or consequence. Resolve the objection most likely to prevent this specific next step. Include applicable pricing or eligibility conditions before the decision. Put proof adjacent to the claim it supports; leave out a proof block if none is cleared.
 
-Deliver paste-ready copy by placement: desktop/mobile headline and CTA (reuse the same string when it fits), supporting copy, relevant proof and necessary friction or confirmation text. Keep claims, sources, qualifiers, CTA target and verification state in a separate editor note. Follow one full journey from arrival through confirmation. Verify that a short mobile button still promises the same action. State whether the path was exercised, documented by a supplied screen, or only described.
+Deliver paste-ready copy by placement: desktop/mobile headline and CTA (reuse the same string when it fits), supporting copy, relevant proof and necessary friction or confirmation text. Keep claims, sources, qualifiers, CTA target and verification state in a separate editor note. Follow one full journey from arrival through confirmation. Check the destination independently for each device, plan, or entry path when flows differ. A mobile dialer, desktop form and sign-in screen call for different labels. Count the actual characters, including spaces, for constrained strings. State whether the path was exercised, documented by a supplied screen, or only described.
 
 Treat expected conversion effects as hypotheses. A results claim needs a defined comparison, event, denominator and window.
 

@@ -31,7 +31,7 @@ The decision ledger contains six IDs exactly once. Totals are 1 eligible, 2 excl
 
 ## Edge prompt
 
-Keep the same files and change the size rule to **all company sites**, with at least one verified site in CO or AZ. B and F now join A as eligible. F has two company sites regardless of the missing state, and its first site establishes territory presence. C and E still need evidence; D stays excluded. An unrecognized account ID on a site row must stop the run and identify the offending row.
+Keep the same files and change the size rule to **all company sites**, with at least one verified site in CO or AZ. B and F now join A as eligible. F has two company sites regardless of the missing state, and its first site establishes territory presence. C and E still need evidence; D stays excluded. An unrecognized account ID or an unterminated quoted CSV field must stop the run and identify the offending record. Neither output file should exist. Set C's roster flag to `no` to check that the handoff asks for both the complete roster and the unresolved exclusion check.
 
 ## Published-count exercise
 

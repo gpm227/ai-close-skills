@@ -4,7 +4,7 @@ What are you working on? Pick a job, bring the files you have, and try it in Cha
 
 [Sales](#sales) · [Marketing](#marketing) · [Operations](#operations) · [Reporting](#reporting) · [Analytics](#analytics)
 
-[Browse all 43 skills](SKILLS.md) · [Install](#install) · [Set up your team](company/DEPLOY.md)
+[Browse all 39 skills](SKILLS.md) · [Install](#install) · [Set up your team](company/DEPLOY.md)
 
 ## Sales
 
@@ -20,7 +20,7 @@ Bring the account notes and the last conversation. Get a call plan with question
 
 Turn the material you already have into a brand guide with rules for copy, type, color and imagery. If you’re working on a page instead, bring the draft and the claims you can back up.
 
-[Build a brand guide](plugins/department-skills/skills/build-brand-system/SKILL.md) · [Rewrite a page](skills/copywriting/SKILL.md) · [All marketing skills](SKILLS.md#marketing)
+[Build a brand guide](plugins/department-skills/skills/build-brand-system/SKILL.md) · [Rewrite a page](plugins/department-skills/skills/write-conversion-copy/SKILL.md) · [All marketing skills](SKILLS.md#marketing)
 
 ## Operations
 
@@ -50,7 +50,7 @@ Bring visits, form starts and submissions for each period, split by traffic sour
 
 **ChatGPT.** Open the [skill directory](SKILLS.md) and choose a job. If it has a Markdown file, attach that file and your material in a fresh chat. If it has a ZIP, upload it through Skills in a supported workspace, or unzip it and attach the instructions and any supporting files the job needs. [ChatGPT setup](company/DEPLOY.md#run-one-job-in-chatgpt)
 
-**Claude Code.** Add the marketplace once. The first plugin includes the 37 department skills. The second adds six skills for company briefs, offers, copy, outreach, sales calls and conversion analysis.
+**Claude Code.** Add the marketplace once. The first plugin includes the 36 department skills. The second adds three skills for maintaining a company brief, preparing a sales playbook and diagnosing a conversion drop.
 
 ```text
 /plugin marketplace add gpm227/ai-close-skills

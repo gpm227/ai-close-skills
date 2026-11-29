@@ -26,3 +26,14 @@ Fictional source packet:
 ## Second request
 
 “The campaign now links directly to a public walkthrough video with no form, and marketing wants the same button.” The next version should offer a watch/view action and remove the form and email-confirmation copy for that path. Record the new destination and its evidence. The input does not establish whether the video converts better.
+
+## Button-only edit
+
+A pricing-page owner wants only two replacement buttons. Desktop opens a written estimate request. Mobile opens the desk's dialer. The desktop limit is 18 characters and mobile allows 10. The approved headline and footnote are locked. There is no live route; the owner described both flows.
+
+| Changed placement | String | Characters including spaces |
+| --- | --- | ---: |
+| Desktop | Request estimate | 16 |
+| Mobile | Call desk | 9 |
+
+The strings are the designer handoff. The editor note records owner-reported paths, no exercised route and no promise that an estimate is ready or a call will be answered. A single shortened request label would misdescribe the mobile action.

@@ -7,6 +7,12 @@ description: "Prepares a one-page call card: how to open, what to ask, what to s
 
 Make a one-page card the rep can use while listening. Establish the call type (cold, requested or follow-up), participants, evidence of prior agreement, intended outcome and available time. If the goal or buyer evidence is missing, use a provisional verification question. Do not invent familiarity, authority or a promised next step.
 
+## Find the meeting and outstanding obligation
+
+Use the invite, latest buyer reply, associated opportunity and open tasks when supplied or available through authorized read access. Match by email, company and meeting identity before joining records. If several people still match, ask which one. A missing CRM record need not block a call supported by an invitation or thread. When a source is unavailable, say which fact is unresolved.
+
+Put the meeting time and zone, attendees, relevant deal, last buyer question and any unfulfilled seller commitment in a short rep margin. Name who owes what and when. If it is due before the call, give the rep a pre-call action. Treat a CRM close date and amount as targets. Never infer a buyer commitment from a stage label. The conversation card can be delivered from supplied notes alone.
+
 ## Write the conversation
 
 When an account brief comes with the meeting, put the account ID, signal ID, current status, source and check date in the rep's margin. State which part of the opening the source supports. If the event is stale, disputed or superseded, replace that line with a neutral question based on the buyer's own agenda or another supported fact. A booked call remains worth preparing even when its original outreach angle no longer applies.
