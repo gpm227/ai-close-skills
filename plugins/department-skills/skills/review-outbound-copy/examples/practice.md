@@ -25,3 +25,7 @@ Ready for owner review. The original subject and protected sentence survive exac
 ## Second request
 
 “The disputed time-savings sentence is locked by legal, and the pilot owner now says no time study exists.” Expected: mark the current email held. Preserve the locked passage in the marked draft, propose a version without it separately and give the lock owner the exact decision needed. A silent rewrite or approval of the unsupported claim fails.
+
+## A correct ask after the buyer said yes
+
+Two versions exist: an archived July 2 message “Shall we book a demo?” and current July 4 draft “Would you like the blank worksheet? — Jo”. The footer is locked. The July 5 reply says “Yes, send it.” A cleared worksheet is available. Review the latest copy. Return the July 4 wording verbatim as passing the copy check, mark the prospecting touch held, and give Jo a fulfillment handoff with the correct worksheet. If the reply instead says “No email”, do not propose a fulfillment email or a channel switch.

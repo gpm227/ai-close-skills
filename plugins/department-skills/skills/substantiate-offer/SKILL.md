@@ -20,6 +20,12 @@ For a proposed deadline, discount, repeat service or guarantee, work the figures
 3. Reserve the affected resource in the period the work falls due. For a single pool of hours, report both initial-only capacity and capacity with full remedies reserved, rounding whole units down. With separate constrained teams or months, show each limit. An expected claim rate, if supplied, can inform planning, but does not establish the maximum obligation.
 4. Show which constraint binds. When the economics fail, give an actionable choice: launch the viable approved scope, narrow the obligation, or propose a new price and reserve. For a required margin below 100%, minimum fee is unit cost divided by (1 minus margin floor), rounded **up** to the next payable increment. Keep an unapproved option in the internal decision, with the owner and exact change needed. If critical inputs are missing, give the feasible part and name the missing value instead of certifying the margin or the guarantee.
 
+## Reconcile what the buyer pays and what the team can still promise
+
+For a staged fee, build a short schedule of amount, trigger, credit and remaining balance. Sum amounts once. A credited deposit changes when cash arrives; it does not increase the fee used in the margin calculation. If a refundable amount, tax, pass-through charge or cancellation changes retained revenue, use the supplied terms and show the unresolved scenario separately.
+
+For a dated booking recommendation, start with the resource owner's remaining capacity. If the record gives total hours and existing commitments, subtract the commitments first. If it already says net available, subtract nothing again. Reserve base work and maximum proposed remedies in their due periods. Give the seller the exact number of additional orders they may quote under the approved terms versus a proposed remedy; capped or repriced terms stay internal until their owner authorizes them.
+
 ## Decide what belongs in the offer
 
 - If the buyer has no proposed wording, start from the delivery owner's notes, a completed order or a current service description. Write down who receives what, what they supply and what counts as delivery. A past order can illustrate scope; confirm that the team still offers it before promising it to the next buyer. Return an internal draft when publication authority is unknown.

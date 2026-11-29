@@ -31,6 +31,18 @@ Keep a decision ledger separate from customer-facing wording. Record the claim, 
 
 When the payer and user choose for different reasons, select one primary decision for the intro and give the other audience its own proof in the talk track. Include a loss or non-fit where available. If the reason buyers switch remains unknown, name exactly what to ask in the next interview and deliver the supported category and mechanism now.
 
+## Find what actually decided the sale
+
+Start from one recent decision. Read the win or loss beside the current offer and, if supplied, the actual alternative's terms. Ask three questions of each proposed differentiator:
+
+| What happened in that purchase? | How the rep can use it |
+| --- | --- |
+| Every considered supplier had to meet the requirement. | Treat it as the price of admission. Explain the capability without calling it unique. |
+| The buyer picked one eligible alternative because of a documented trade-off. | Lead with the mechanism that resolved that trade-off for this buyer. Name the competing alternative and buyer segment privately. |
+| The buyer liked a feature but did not say it affected the decision. | Put it in supporting proof; label the reason to switch as a hypothesis. |
+
+Test a strong comparative by substituting the best credible alternative into the sentence. If the alternative can say it truthfully too, narrow the category or choose a better-supported reason. A missing feature on a competitor's short web page is inconclusive. When no selection reason is known, still give the supported intro and ask the buyer “Which other option met your requirements, and what tipped your choice?”
+
 ## What you get back
 
 A one-page brief: audience, buying moment, alternatives, category, promise, proof, open questions. Plus a one-sentence intro and a one-minute version for sales calls.

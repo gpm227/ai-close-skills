@@ -20,3 +20,7 @@ A source file governs its own release. Record older screenshot color as observed
 ## Boundary test
 
 A new reseller flyer has a black photo background. The white-page contrast numbers do not carry over, and the web font license gives no print usage. Check the actual location and each approved pairing or use a proposed opaque background and the permitted print fallback pending owner approval.
+
+## Try translucent type
+
+For an isolated new test, the release uses 50%-opaque black text on white and the owner requires 4.5:1. Run `python3 scripts/pair.py "#FFFFFF" "#000000" 0.5` from the skill folder. The effective gray is #808080 and the ratio is about 3.95:1. Using the original black would give 21:1 and the wrong release decision. At 70% opacity the ratio clears the gate; that amendment is a proposed color treatment until the release owner accepts it.

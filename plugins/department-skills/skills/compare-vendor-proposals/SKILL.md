@@ -13,6 +13,10 @@ Start with the quotes or pasted pricing clauses. Pull out the billing period, in
 4. Compare at expected volume and at a decision-changing volume or boundary. Solve for a tie only within the pricing tiers and term where the formula is valid. Check at least one quantity on each side. Show currency conversion only with a supplied dated rate.
 5. Return a comparison table, calculations keyed to clauses, one recommendation the evidence allows and the smallest set of vendor questions whose answers can change it. Include owners for unanswered questions. Honor explicit hard requirements before preferences.
 
+### If a renewal notice or switching date changes the winner
+
+Build a small cash calendar with the notice deadline (including receipt rule and time zone), next unavoidable payment, service window and earliest effective exit. Price the **decisions still available today**. A renewal that has already bound the buyer is payable even if they switch vendors. Include it on both decision paths; disclose unused or overlapping coverage. Distinguish a request for a waiver from an agreed release. If delivery or acknowledgment evidence is missing, compute the choices on both sides of that fact. [Try the renewal decision with and without timely receipt](examples/renewal.md).
+
 [Compare an annual prepayment and a monthly overage quote](examples/practice.md).
 
 ## Try it on your work

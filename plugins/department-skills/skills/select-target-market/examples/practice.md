@@ -26,3 +26,9 @@ The four-site bakery goes to research. Ask for a sample export and who could aut
 ## Edge prompt
 
 Change M1 so an integration is available, and make the bakery approver unavailable until next quarter. No depot approver has been identified. Show what is newly feasible and the evidence needed before declaring a 30-day winner.
+
+## Count buyers who can authorize a pilot
+
+Three sites use the workflow but all require one parent’s purchase approval after the pilot deadline. One separate operator can approve within the week and meets the delivery gate.
+
+**Check.** Report three workflow observations and one parent buying group for the sites; start with the separate operator. If one site documents its own spending authority and timely decision, reopen that comparison rather than assuming all branches are independent.

@@ -61,6 +61,23 @@ class PartnerWorkflows(unittest.TestCase):
                 self.assertNotEqual(run.returncode, 0)
                 self.assertEqual(run.stdout, "")
 
+    def test_identified_reporting_population(self):
+        runner = self.script("period-report", "compare.py")
+        daily = self.workspace / "regional.csv"
+        rows = ["date,units,region", "2026-10-01,12,CO", "2026-10-01,19,AZ",
+                "2026-11-01,15,CO", "2026-11-01,90,AZ"]
+        cmd = [sys.executable, runner, daily, "--metric", "units", "--cutoff", "2026-11-01",
+               "--scope-column", "region", "--scope-value", "CO"]
+        daily.write_text("\n".join(rows))
+        result = json.loads(subprocess.check_output(cmd))
+        self.assertEqual((result["prior_total"], result["current_total"], result["change_pct"]),
+                         (12, 15, 25))
+        daily.write_text("\n".join(rows[:-1] + ["2026-11-01,90,"]))
+        result = subprocess.run(cmd, capture_output=True, text=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("Missing region", result.stderr)
+        self.assertEqual(result.stdout, "")
+
     def test_reporting_benchmarks(self):
         runner = self.script("period-report", "compare.py")
         for case in ("a", "b"):

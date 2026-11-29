@@ -1,0 +1,91 @@
+{
+  "page_counts": {
+    "read": 2,
+    "failed": 1,
+    "pending": 0,
+    "excluded": 0
+  },
+  "observations": 4,
+  "retained": 3,
+  "repeated_key_observations": 1,
+  "unresolved_key_observations": 0,
+  "missing_fields": {
+    "exact_pair": 0,
+    "Item": 0,
+    "Room": 1
+  },
+  "pages": [
+    {
+      "url": "https://x.example/ex/1",
+      "status": "read",
+      "reason": "",
+      "observations": 2
+    },
+    {
+      "url": "https://x.example/ex/2",
+      "status": "read",
+      "reason": "",
+      "observations": 2
+    },
+    {
+      "url": "https://x.example/ex/3",
+      "status": "failed",
+      "reason": "User reports failed load; no capture supplied, no fetch permitted.",
+      "observations": 0
+    }
+  ],
+  "retained_sources": [
+    {
+      "key": {
+        "exact_pair": "[\"Map\",\"Blue\"]"
+      },
+      "source_url": "https://x.example/ex/1",
+      "observed_date": "2026-11-29",
+      "observation": 1,
+      "locator": "P1 row 1"
+    },
+    {
+      "key": {
+        "exact_pair": "[\"Map\",\"Green\"]"
+      },
+      "source_url": "https://x.example/ex/1",
+      "observed_date": "2026-11-29",
+      "observation": 2,
+      "locator": "P1 row 2"
+    },
+    {
+      "key": {
+        "exact_pair": "[\"Drum\",null]"
+      },
+      "source_url": "https://x.example/ex/2",
+      "observed_date": "2026-11-29",
+      "observation": 2,
+      "locator": "P2 row 2"
+    }
+  ],
+  "key_exceptions": [],
+  "conflicts": [],
+  "duplicate_groups": [
+    {
+      "key": {
+        "exact_pair": "[\"Map\",\"Blue\"]"
+      },
+      "observations": [
+        {
+          "source_url": "https://x.example/ex/1",
+          "observed_date": "2026-11-29",
+          "observation": 1,
+          "locator": "P1 row 1"
+        },
+        {
+          "source_url": "https://x.example/ex/2",
+          "observed_date": "2026-11-29",
+          "observation": 1,
+          "locator": "P2 row 1"
+        }
+      ],
+      "supplemental_fields": {}
+    }
+  ],
+  "text_escapes": []
+}

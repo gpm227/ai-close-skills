@@ -29,6 +29,10 @@ Record the audience, exact unit and count limit, product or legal name that must
 
 If a limit forces a choice, cut a secondary detail before a condition that defines whether a claim is true. Keep the exact locked words, show the conflicting counts and ask for a short approved form only when necessary. Return clean copy in separate, labeled blocks with no citations or meta copy inside them. Follow with a placement-to-source ledger, visible counts, and any hold. If the user explicitly asks for copy only, run those checks before delivery and return just the copy unless a conflict prevents use.
 
+Use the source with authority for each fact. Current product packaging settles contents; the operative rate sheet settles paid options; a buyer quote alone settles neither. Older brochures belong in the ledger when they materially conflict. On a short form, write the shortest complete, truthful description first; expand only when a second detail helps the buyer distinguish the product.
+
+Use the destination's actual counting unit. For example, `len(text)` counts Unicode code points, `len(text.encode("utf-8"))` counts UTF-8 bytes and `len(text.encode("utf-16-le")) // 2` counts UTF-16 code units. Accents and emoji can produce different results. If the owner specifies graphemes or a platform counter, use that counter or a grapheme-aware implementation; preserve the exact submitted text. For a locked name that cannot fit, show its measured length in that unit and deliver any other usable placements.
+
 ## What you get back
 
 Ready-to-paste versions labeled by placement, then a list mapping each claim to its source, and anything that still needs a decision.

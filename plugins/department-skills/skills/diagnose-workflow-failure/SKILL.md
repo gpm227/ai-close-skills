@@ -13,6 +13,10 @@ When the report is just â€œthe form was submitted and the lead never appeared,â€
 4. Design a replay at the earliest safe boundary for each event. Skip confirmed completed effects, retry confirmed missing effects with stable keys and quarantine ambiguous non-idempotent effects. Name the operator, scope, stop condition and expected counts. An approved operator should try one appropriate case first and verify the destination before expanding. A request for diagnosis yields a plan; record execution only when it actually occurs.
 5. Deliver the causal timeline with trace references, effect ledger, candidate fix, replay sequence and a post-check that reconciles expected versus actual effects and detects duplicates. If cause is unknown, offer the smallest read-only observation that would settle it.
 
+### Can a missing record justify replay?
+
+For every negative lookup, record key, tenant or workspace, destination coverage watermark, consistency guarantee and any attempts that could still settle after it. Pause or isolate queued retries and account for in-flight attempts. A clean export ending before the last attempt, an unavailable lookup or a generic matching description leaves delivery unknown. While finality is unknown, another append can double the effect. With documented atomic idempotency, a replay of the **same** key can be safe within its retention period; verify that guarantee covers the intended recovery time. [Work the watermark incident](examples/watermark.md).
+
 [Diagnose a timeout with three different recovery states](examples/practice.md).
 
 ## Try it on your work

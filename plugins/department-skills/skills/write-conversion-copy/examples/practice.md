@@ -37,3 +37,9 @@ A pricing-page owner wants only two replacement buttons. Desktop opens a written
 | Mobile | Call desk | 9 |
 
 The strings are the designer handoff. The editor note records owner-reported paths, no exercised route and no promise that an estimate is ready or a call will be answered. A single shortened request label would misdescribe the mobile action.
+
+## When the plan is annual but the headline sounds monthly
+
+The approved card offers annual access for $240 paid at enrollment. A marketing draft says “From $20”. Both pricing cards open a plan review, which has a separate payment step. The owner allows a monthly equivalent only beside the full annual amount.
+
+**Pricing copy:** “$240 billed annually ($20/month equivalent).” **Card button:** “Review plan”. If mobile cannot display both the annual terms and the equivalent, keep “$240 billed annually” there. A new checkout that charges directly would require a fresh label and evidence of the amount and consent at that step.

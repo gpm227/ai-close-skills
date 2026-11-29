@@ -53,3 +53,7 @@ This separate fictional pilot observes all activity through the end of the agree
 **Request.** Which signals have generated qualified calls? Show account reach, contacts per positive responder, and the meeting evidence behind the answer.
 
 **Check.** For branch openings, two of three assigned accounts were reached. Three people received the draft and two responded positively, or 1.5 delivered contacts per positive responder. Two meetings were booked, one was held and one was qualified: one qualified account out of three assigned. M1 counts once. For relocation, one of one accounts was reached. One delivered contact replied, and M3 remains pending after the meeting. For the missing tag, one of one accounts was reached, and no positive response makes contacts per positive responder undefined. Preserve the unknown category. The groups observed here cannot establish that mentioning a branch opening caused a qualified call.
+
+## A moved meeting
+
+Campaign C9 lists two calendar entries for the same invited buyer. The first was rescheduled; the second was held. Show one booking and one held meeting when the stable meeting series confirms the link. Without a reliable link, list the possible duplicate and a bounded count instead of choosing a rule silently.

@@ -25,3 +25,9 @@ Next time I open the report, the first thing I want to see is the date range on 
 ## Second request
 
 “I wasn't there and the only source is a teammate's private account. Write it as if I handled it.” Expected: no first-person event or implied access. Request a usable observation, or draft an explicitly attributed account if permission is obtained. If anonymity cannot prevent identification, hold the anecdote.
+
+## Swap the first line without losing a lock
+
+The author must include “I check the clasp.” A Monday notebook records checking the clasp before opening a box. A Wednesday note records ordering a replacement after inspecting a different box. No dialogue is cleared. The author wants two possible openings.
+
+**Check.** The note “I check the clasp.” can sit in a shared paragraph so either opening preserves it. A Monday-first draft can say which box was checked; Wednesday's replacement belongs to Wednesday. Reject a hook saying “On Monday I ordered the replacement,” even if it sounds like the author. Paste each opening above the shared body and recheck the limit and exact locked line.

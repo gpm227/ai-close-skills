@@ -49,3 +49,9 @@ This independent fictional case uses only the supplied material. As of October 9
 **Request.** Produce a brief and a decision on the expansion angle for each bank. Show the review notes and one opening for any bank that meets the event rule.
 
 **Check.** B01 supports asking Tess “How are you planning cash pickups for the River Street branch?” Preserve H1 and October 5. B02 remains an eligible account. J1 documents a relocation, which supplies no evidence of an additional branch. Hold the expansion angle and record what would clear it. Neither notice establishes a cash problem, a current vendor or savings.
+
+## An existing thread changes the opening
+
+The new site is confirmed. A buyer at the verified account already requested your checklist yesterday; a task assigned to the rep is open. A similarly named company has a separate open deal.
+
+**Check.** Start by checking whether the checklist was sent and, if still owed, route that obligation to the rep. Use the original thread. Without the buyer request or task, the verified site can support a first discovery question. Never borrow the namesake’s deal.

@@ -68,6 +68,11 @@ def extract(document):
             if not isinstance(snapshot, str) or not snapshot.strip():
                 raise ValueError(f"Supply a nonempty snapshot filename for {url}")
             page_evidence["snapshot_file"] = snapshot
+        if "capture_date" in page:
+            capture_date = page["capture_date"]
+            if not isinstance(capture_date, str):
+                raise ValueError(f"Supply an ISO capture date for {url} or omit it when unknown")
+            page_evidence["capture_date"] = date.fromisoformat(capture_date).isoformat()
         locators = page.get("row_locators")
         if locators is not None and (not isinstance(locators, list) or len(locators) != len(rows)
                                      or any(not isinstance(loc, str) or not loc.strip() for loc in locators)):

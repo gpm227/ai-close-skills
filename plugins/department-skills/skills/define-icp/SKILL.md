@@ -13,6 +13,8 @@ Get the offer, service constraints and pursued, won, lost or disqualified exampl
 
 If the owner supplies only a description of the offer, draft the buyer's job and a short list of possible gates for review. Ask which conditions would actually make the owner decline a willing buyer. Until they answer, leave eligibility undecided. An explicitly open service area is a usable rule. An empty cell in an intake sheet is an unanswered question.
 
+When the owner authorizes CRM research, read the service policy and a mix of pursued, won and lost records for the same offer and period before asking for examples. For a proposed buying signal, compare when it became observable to a rep with when the purchase decision was made. Implementation events recorded after signature cannot guide acquisition prospecting. A missing note in a lost deal leaves the attribute unknown.
+
 1. Name the buyer's job and the entity being qualified. Separate company, franchise, location, buying group and contact where those distinctions change a count.
 2. Convert each hard rule into a reproducible test. Specify the unit, qualifying population, geographic scope, inclusive or exclusive endpoints and verification source. Distinguish a hard disqualifier from a signal used for ranking after qualification. Keep lost reasons unknown unless the buyer or a reliable record supplies them.
 3. Test exclusion first. A confirmed disqualifier yields **excluded** even when other fields are unknown. With all hard checks verified and clear, return **eligible**. Otherwise return **needs evidence** and identify the smallest missing check. When equally authoritative rules conflict, show the result under each and ask the owner if the choice changes the decision.

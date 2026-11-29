@@ -15,6 +15,12 @@ Use when an expert has experience but needs an argument another practitioner cou
 4. If the argument needs outside evidence, frame a focused question for research. Share only cleared context with an authorized research tool such as Claude Research. Ask for dated primary sources, pinpoint evidence, contradictory findings and gaps. Check returned sources directly before relying on the claims. Without access, keep the disputed section qualified or pending and draft the defensible remainder.
 5. Draft in the expert's voice at the requested length or format. Quote only exact cleared words. Only use first person for the expert's own experience. End where the reader can make a different decision.
 
+## Test the recommendation before writing the lead
+
+Make a two-column note for the editor: what the proposed explanation predicts and what the strongest competing explanation predicts. If both explain the available facts, label the mechanism unresolved. Offer the reader a decision they can make under either explanation, or name the condition on which the advice changes.
+
+For a before/after anecdote, compare like units and inspect what else changed: who entered the sample, deadline, workload, measurement or reporting. Specify one comparison that can actually tell the explanations apart (for example, jobs with the same rush status, distributed across both treatments). “Get more data” alone leaves the question unanswered. If the expert read a log, they may say what the log shows; attribute attendance, customer statements and other people's observations only to their actual sources.
+
 Deliver the thesis, strongest counterargument and its consequence, evidence-to-claim map, draft and one discriminating question or piece of evidence that would change the recommendation.
 
 [Practice an editorial argument with a real counterexample](examples/practice.md).

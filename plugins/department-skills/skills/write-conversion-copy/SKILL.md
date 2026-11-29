@@ -23,6 +23,12 @@ Build the headline around the offer and its mechanism. Use a supporting line onl
 
 Deliver paste-ready copy by placement: desktop/mobile headline and CTA (reuse the same string when it fits), supporting copy, relevant proof and necessary friction or confirmation text. Keep claims, sources, qualifiers, CTA target and verification state in a separate editor note. Follow one full journey from arrival through confirmation. Check the destination independently for each device, plan, or entry path when flows differ. A mobile dialer, desktop form and sign-in screen call for different labels. Count the actual characters, including spaces, for constrained strings. State whether the path was exercised, documented by a supplied screen, or only described.
 
+## Inspect the price and action as a pair
+
+Where a price is part of the decision, read the approved terms and the checkout or intake evidence side by side. Record the amount and unit the visitor will actually owe, billing interval, charges due now versus later, eligibility, and exactly which step triggers payment or commitment. A monthly equivalent for an annual-only purchase needs the full payable annual amount and billing cadence at the pricing decision, including on the small-screen placement. Keep a deposit credited to the full price distinct from an additional fee.
+
+Read the price block and button as a customer: “If I click now, what happens to my money or booking?” On a review screen, the button should offer review; on the charge or submission itself, name that commitment. When terms establish a price but no evidence establishes the charge trigger, deliver the pricing copy and hold only the disputed action. When the owner locks a misleading claim, preserve the quoted original privately, keep that placement on hold, and give the smallest corrected wording for sign-off.
+
 Treat expected conversion effects as hypotheses. A results claim needs a defined comparison, event, denominator and window.
 
 [Practice on a request form that cannot book a meeting](examples/practice.md).

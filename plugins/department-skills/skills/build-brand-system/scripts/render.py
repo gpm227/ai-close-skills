@@ -160,12 +160,14 @@ def render(data, folder):
         .specimen h1{font-size:clamp(1.65rem,3.5vw,2.6rem);letter-spacing:-.025em;margin:.65em 0 .12em;max-width:none}
         .specimen .intro{margin:.2rem 0 .8rem}.specimen figure{margin:0 0 1rem}
         .specimen figure img{display:block;width:100%;height:auto}
+        .specimen figure .print-art{display:none}
         .specimen figure a{color:inherit;text-decoration:none}
         .specimen .steps article{display:flex;align-items:baseline;gap:.7rem;border:0;padding:.25rem 0;flex-wrap:wrap}
         .specimen .steps svg{height:1rem;width:1rem;align-self:center;flex:none}
         .specimen .steps h2{font-size:1rem;margin:0}.specimen .steps p{margin:0}
         .specimen .cta{margin:.2rem 0 .8rem}
-        @media print{.specimen h1{font-size:23pt}.specimen figure{margin:.1in 0 .12in}
+        @media print{.specimen figure picture{display:none}.specimen figure .print-art{display:block}
+        .specimen h1{font-size:23pt}.specimen figure{margin:.1in 0 .12in}
         .specimen .steps article{min-height:0;position:static;display:block;padding:.04in 0}
         .specimen .steps article svg{position:static;vertical-align:middle;margin-right:.07in}
         .specimen .steps h2,.specimen .steps p{display:inline;margin-right:.08in}
@@ -201,7 +203,9 @@ def render(data, folder):
             artwork = f'<img src="{image_uri}" alt="{alt}">'
             if device.get("mobile_file"):
                 mobile_uri = raster_uri(folder, string(device, "mobile_file"))
-                artwork = f'<picture><source media="screen and (max-width: 40rem)" srcset="{mobile_uri}">{artwork}</picture>'
+                # A print invoked from a phone can retain the tall screen source.
+                artwork = (f'<picture><source media="(max-width: 40rem)" srcset="{mobile_uri}">{artwork}</picture>'
+                           f'<img class="print-art" src="{image_uri}" alt="{alt}">')
             figure = f'<figure>{artwork}<figcaption>{finding}</figcaption></figure>'
             content = (f'<div class="specimen"><h1>{tag(sheet,"headline")}</h1><p class="intro">{tag(sheet,"intro")}</p>'
                        f'{cta}{figure}<div class="steps">{"".join(panels)}</div></div>')
@@ -219,7 +223,14 @@ def render(data, folder):
     else:
         brief = [f"# Portable voice brief · {string(data,'company')}", "Approval: " + data["status"],
                  "Approved-source copy for this job: " + string(sheet, "headline")]
-    require(len(data["voice"]) >= 2 and data["visual"], "Include voice and visual rules")
+    if private_only:
+        has_observation = any(rule.get("refs") and rule.get("status") == "observed"
+                              for rule in data["visual"])
+        require(data["voice"] or has_observation, "Supply at least one evidenced writing or visual rule")
+        if not data["voice"]:
+            guide.append("<p>Writing voice unverified. No writing sample was supplied.</p>")
+    else:
+        require(len(data["voice"]) >= 2 and data["visual"], "Include voice and visual rules")
     for rule in data["voice"]:
         guide.append(f'<article><h3>{tag(rule,"rule")}</h3><p>Before · {tag(rule,"before")}</p><p>After · {tag(rule,"after")}</p><small>{refs(rule)}</small></article>')
         portable = rule.get("portable")
@@ -237,6 +248,8 @@ def render(data, folder):
     if not private_only and len(brief) == 3:
         brief.append("No reusable public-source voice examples were supplied. Request one cleared writing sample.")
     guide.append('</section><section><h2>Visual system</h2><ul>')
+    if not data["visual"]:
+        guide.append("<li>Visual identity unverified. No visual source was supplied.</li>")
     for rule in data["visual"]:
         require(rule["status"] in {"observed","proposed"}, "Label visual decisions")
         guide.append(f'<li><b>{tag(rule,"status")}</b> · {tag(rule,"rule")} <small>{refs(rule, optional=rule["status"]=="proposed")}</small></li>')
@@ -271,8 +284,10 @@ def render(data, folder):
 
     if sheet is None:
         guide.append("<p>Guide only. No buyer-facing copy or design handoff has been produced.</p>")
-        return {"guide.html": page("Brand guide", "".join(guide)),
-                "voice-brief.md": "\n\n".join(brief) + "\n"}
+        files = {"guide.html": page("Brand guide", "".join(guide))}
+        if data["voice"]:
+            files["voice-brief.md"] = "\n\n".join(brief) + "\n"
+        return files
 
     guide.append('<section><h2>One-sheet evidence</h2><ul>')
     for label, item in [(sheet["headline"],sheet)]+[(c["label"],c) for c in cards]:

@@ -29,3 +29,9 @@ Write the introduction a lab supervisor can repeat to purchasing. Work only with
 ## Boundary test
 
 Add a third interview saying “we chose next-day pickup.” You now have another reason a buyer chose the service. Without a current written service level, the public intro still cannot promise next-day pickup. A request for the final 90-character directory entry belongs to the descriptions workflow once positioning is approved.
+
+## A requirement both finalists met
+
+A publisher required signed delivery receipts from both bindery couriers. Its buyer chose the service that collects separate batches at its existing press changeovers. The other finalist's quote offers a single daily collection. A public service card covers collections at agreed press changeovers. One lost buyer needed same-hour pickup.
+
+**Rep decision.** Lead with “We collect bindery batches at your agreed press changeovers.” Keep signed receipts as a qualification item if the current terms support that service. The one observed choice was about fitting the existing press schedule. Do not say “the only courier with receipts” or promise emergency pickup. If the buyer instead says both couriers supported changeovers and chose solely on price, hold the scheduling preference as a reason to win and ask for the actual price evidence.

@@ -15,6 +15,8 @@ Turn inbound replies into an accountable action queue. Read the latest authored 
 4. For a timing request record the stated date, window and timezone when available. Leave an ambiguous window in the buyer's words. For a question use approved facts or assign the precise question for verification. Do not manufacture an answer to keep a conversation moving.
 5. Draft only when a response is warranted. Label each owner action proposed until a source shows it was submitted or completed. When a mail notice confirms its own automatic retry, attribute that state to the mail system. The handoff can assign address correction even when nobody has opened a correction ticket.
 
+Before returning drafts, group the batch by verified account/person and check the latest in-scope thread, active sequence and open suppression tasks if approved access is available. A later account-wide removal can block an earlier positive reply at the same company. Reference an existing task that covers the same recipient, channel and scope; an open task is not confirmation. A phone-only stop and an explicit email request can coexist: route the phone stop first and respond by email only within the request and any existing email restrictions.
+
 ## Deliver the queue
 
 For each message give the thread or reply ID, sender, precise intent, target person or account, owner, action, timing, disposition, supporting phrase and draft if appropriate. If a source is missing, flag the narrow verification needed. Verify one primary row per inbound ID and all additional actions for multi-intent replies. Return removal requests first so the operator can act before a sales follow-up.

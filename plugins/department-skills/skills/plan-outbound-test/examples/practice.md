@@ -31,3 +31,9 @@ Randomize at account level before Day 0. Both contacts inherit their group's ass
 ## Second request
 
 “Halfway through, our rep changed B's offer to a free audit and started contacting both people. Tell me the winning introduction.” A credible read identifies when treatment and contact policy changed, isolates comparable observations if possible, and declines to attribute the mixed-period difference to the introduction.
+
+## Bookings already on the calendar
+
+Eight assigned accounts. The window is based on booking creation. One meeting was booked before the window and held during it. A second was booked inside it, then moved two days with the same meeting ID. Both accounts are assigned.
+
+**Check.** One new booking, one of eight accounts booking (12.5%), and one pre-existing meeting held. The reschedule adds zero bookings. The held meeting may count in an all-held operational report, but does not convert one of the newly booked meetings.

@@ -13,6 +13,10 @@ Start with a plain-language description of what happens today and what should ha
 4. Distinguish transient throttling/timeouts (bounded backoff and retry), permanent invalid inputs (review), and authorization/configuration failures (pause and alert the owner). Record attempt ID, event ID, step, status and destination receipt, with appropriate data minimization. Specify replay boundary, failure queue, incident owner, and how to stop unattended writes.
 5. Deliver node-by-node spec or importable workflow plus a field map and acceptance table. Produce importable JSON only for a known installed platform/version, verify import in an isolated environment if available and state whether tested. Cover duplicate/concurrent delivery, changed record, out-of-order update, malformed input and lost acknowledgment after a write. Model expected counts with fixture IDs. Live activation requires the system owner's decision and monitoring destination.
 
+### Dispatch after a worker loses its lease
+
+Specify what another worker may do when a lease expires. A new lease proves who owns the queue now; it cannot prove the previous worker never submitted an external write. For an append-only effect, persist send intent before dispatch. Expiration after intent routes the event to reconciliation unless the destination safely deduplicates or provides proof of absence. If a paused worker could resume, fence it at the destination when supported or require an operator to quiesce the old worker before a manual retry. Test the state at each crash point, including the interval between intent and the call. [Use the crash-point drill](examples/crash-points.md).
+
 [Design and check a two-effect CRM handoff](examples/practice.md).
 
 ## Try it on your work

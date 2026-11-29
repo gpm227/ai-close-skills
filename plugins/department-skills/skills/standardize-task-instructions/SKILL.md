@@ -13,6 +13,8 @@ Start with a representative input and an example the process owner accepted. If 
 4. Freeze observable assertions for the normal case, one materially different or unseen input and one exception before assessing an output. Keep the expected evidence with the grader, separate from the worker's instructions for a fresh evaluation. Replay on the original; ask an independent worker to use only the candidate instructions and a reserved input when available.
 5. Deliver the SOP, invocation, fixture inputs, expected outputs and a short verification record with input, instruction revision, observed artifact, verdict per check and unresolved owner decisions. Clearly distinguish a designed test from a run. The owner approves the rule before it becomes policy.
 
+Check intersections, not just individual branches. Two single-exception cases can both pass while the procedure gives opposing actions when the exceptions coincide. Ask the owner for the priority only if it is absent; keep the object visible, preserve both facts and hold any irreversible action. Return the known route for unaffected items. Keep the worker packet separate from the answer key so a fresh coordinator can demonstrate the new procedure. [Run a refund-routing handoff](examples/refund-worker.md), then [grade the three cases](examples/refund-grader.md).
+
 [Turn a weekly summary into a reproducible SOP](examples/practice.md).
 
 ## Try it on your work

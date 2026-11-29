@@ -1,0 +1,5 @@
+entity_id,opening_date,as_of,complete_years,independent,current_trial,decision,register_source,trial_source,reason_or_action
+K1,2022-01-02,2026-01-01,3,yes,no,approved,Q1,T3 complete entity-ID list,Three complete years; independent and clear of trials.
+K2,2021-01-01,2026-01-01,5,yes,no,exclude,Q2,T3 complete entity-ID list,Five complete years exceed maximum.
+K3,2024-01-01,2026-01-01,2,yes,yes,exclude,Q3,T3 complete entity-ID list,Current trial T3 matches K3.
+K4,2023-01-01,2026-01-01,3,unknown,no,research,Q4,T3 complete entity-ID list,Verify independence at entity K4.

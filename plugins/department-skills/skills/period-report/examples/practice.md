@@ -45,3 +45,7 @@ date,revenue_usd
 ```
 
 Use cutoff 2026-01-01 and metric revenue_usd. Return $52.50 versus $0, an absolute increase of $52.50, and `"change_pct": null`. If the December row disappears, withhold the comparison and identify December 1 as missing. For a March 31 cutoff in a leap year, end the prior window on February 29 and disclose 31 versus 29 days.
+
+## A scope change
+
+October 1 has 40 net orders for CO; November 1 has 80 with region missing. For the Colorado comparison, the October figure is known and the November figure needs its region. The unfiltered export could show +100%. Run with the two scope arguments from the skill to see the missing-region error.

@@ -5,7 +5,7 @@ description: "Builds a sales presentation organized around the decision the buye
 
 # Build a sales presentation
 
-Build a presentation around one real decision. Ask for the decision-maker, meeting time, acceptable next step, offer, permitted claims and available visual or brand assets. A missing template allows a simple editable layout. A missing decision-maker or disputed commercial claim calls for a visible assumption or a narrower decision.
+Build a presentation around one real decision. When the account or meeting is named, retrieve the active invite, latest buyer request, effective offer and approved assets from available authorized sources or supplied files. Look for who can recommend the next step, who authorizes spend and what the buyer wants colleagues to decide after forwarding it. A CRM stage or sales target does not confer approval authority. Ask only for missing information that changes the decision, scope or deliverable. A missing template allows a simple editable layout. A missing decision-maker or disputed commercial claim calls for a visible assumption or a narrower decision.
 
 ## Build the decision argument
 
@@ -18,7 +18,7 @@ Build a presentation around one real decision. Ask for the decision-maker, meeti
 
 ## Deliver
 
-Provide the editable deck or slide-by-slide content, notes and a source list keyed to slides. Review the titles alone as the buyer's argument. Cross-check every numerical and comparative claim against its source and permitted audience. Inspect the final slide for a specific decision the people in the room can make.
+Provide the editable deck or slide-by-slide content, notes and a source list keyed to slides. For a forwardable version, decide which citations and notes can travel with it. Put private sources and coaching in a separate rep file. Hiding a slide, collapsing an HTML note, or printing without notes still leaves material in an editable source. Inspect both the visible pages and the downloadable source, notes, comments, linked assets and metadata for restricted content. Keep the buyer's copy complete enough to decide without opening the internal file. Review the titles alone as the buyer's argument. Cross-check every numerical and comparative claim against its source and permitted audience. Inspect the final slide for a specific decision the people in the room can make.
 
 [Practice building a four-week pilot decision deck](examples/practice.md).
 

@@ -52,3 +52,15 @@ class CatalogTest(unittest.TestCase):
                         self.assertEqual(archive.read(item), (SKILLS.parent / "LICENSE").read_bytes())
                     else:
                         self.assertEqual(archive.read(item), (path.parent / relative).read_bytes())
+
+    def test_companion_downloads_are_complete_standalone_packages(self):
+        directory = (ROOT / "SKILLS.md").read_text()
+        for skill in (ROOT / "skills").iterdir():
+            if not (skill / "SKILL.md").is_file():
+                continue
+            self.assertIn(f"(chatgpt/{skill.name}.zip?raw=true)", directory)
+            with self.subTest(skill=skill.name), ZipFile(ROOT / "chatgpt" / f"{skill.name}.zip") as archive:
+                for rel in ["SKILL.md", "examples/practice.md"]:
+                    self.assertEqual(archive.read(f"{skill.name}/{rel}"), (skill / rel).read_bytes())
+                self.assertIn(b"examples/practice.md", archive.read(f"{skill.name}/SETUP.md"))
+                self.assertEqual(archive.read(f"{skill.name}/LICENSE"), (ROOT / "LICENSE").read_bytes())

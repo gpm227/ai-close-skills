@@ -7,6 +7,8 @@ description: "Writes a LinkedIn connection note and two short follow-ups to one 
 
 Use for a private invitation or direct message to one professional. A public post needs the author's evidence and voice instead. Read the supplied profile excerpt or post, source and date, relationship state, reason to connect and the desired outcome. Without a specific, attributable detail, ask for a profile excerpt or use an explicitly supplied shared context. Never infer personal acquaintance or attendance.
 
+Check the latest accessible buyer-authored thread and the rep’s connected/pending status before drafting. Match the person by employer and profile or CRM ID. If they requested the resource in an existing email thread, point the rep to that thread and give no LinkedIn sequence. A prior connection or public post does not override an explicit channel choice. If relationship state is unavailable, label the appropriate variants conditional or ask for the one fact that changes the draft.
+
 ## Decide which messages belong
 
 If a rep supplies an account brief, use the signal marked usable for this angle. Carry the account ID, signal ID, source and check date into the rep's notes outside the message. Verify whose action the source describes and why this recipient's responsibilities connect to it. On a hold, expired evidence or conflicting update, say which fact needs checking and withhold the signal-based draft. Another independently verified reason may support a separate draft when requested. If the rep already drafted against an older status, identify which line to retire.

@@ -11,3 +11,7 @@ Rivet Bench is a fictional scenery repair shop. A stage manager has a broken sce
 **Design standard RB-2, November 23, 2026.** An earlier generic serif sheet on a warm paper field was rejected. The new proof must make the photo directions visible in the first scan and put the actual action within reach. Begin with the marked flat or its photographic equivalent. The full-frame and joint views must show the same location. Use the bright surface, assertive hierarchy and evident action of the owner's approved reference as a composition test. The original reference's logo, photograph, accent color and headline belong to that business. Use the shop's own cleared drawing here. If a bicycle repair shop can use the graphic unchanged, redraw it.
 
 Use workshop language, one action and three distinct steps. Keep total visible instructional copy, including words inside the figure, within 55 words. A second writer should be able to draft a follow-up without inventing turnaround. Preserve the first and revised comps for separate reviews. The owner decides whether a template is ready.
+
+## Try a guide from a single approved email
+
+Run `python3 scripts/render.py examples/single-source.json guide-only-output` from the skill directory. The fictional repair desk supplied one sentence and no visual source. Open the resulting internal guide: it should contain one supported writing rule and identify the visual identity as unverified. The only companion is a private voice brief. A public one-sheet, an inferred palette or a second invented writing rule fails this case.

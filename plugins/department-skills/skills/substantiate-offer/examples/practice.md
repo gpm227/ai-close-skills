@@ -37,3 +37,9 @@ A second publisher asks for a one-queue review. Each review takes five analyst h
 | Minimum fee with full reserve | $560 / 0.65 = $861.538…; round up to $861.54 if quoted to the cent. |
 
 The sales owner can launch the approved $800 base review with its stated scope. The repeat needs both capacity reserved and an approved remedy. A proposed $861.54 price requires finance approval. A public headline claiming the repeat at $800 fails the margin and authority checks.
+
+## Advance payment and capacity already sold
+
+Finance approves a $400 setup, with $100 payable on order and credited toward the fee. Work takes three hours, at $60 per hour. Of 15 hours this month, six are already sold.
+
+**Buyer terms.** $100 at order; $300 balance. Internally, the fee remains $400, base cost is $180 and gross margin is 55%. Nine hours remain, allowing three additional setups. If the owner instead reports “15 hours available *after* booked work,” five fit. Never add the deposit again or subtract previously deducted commitments.

@@ -9,7 +9,9 @@ Make a one-page card the rep can use while listening. Establish the call type (c
 
 ## Find the meeting and outstanding obligation
 
-Use the invite, latest buyer reply, associated opportunity and open tasks when supplied or available through authorized read access. Match by email, company and meeting identity before joining records. If several people still match, ask which one. A missing CRM record need not block a call supported by an invitation or thread. When a source is unavailable, say which fact is unresolved.
+When the request names a person or company and relevant read tools are available, look up the next active calendar event and matching CRM contact before asking for a brief. Use its attendee address and company to fetch the buyer thread, the meeting's opportunity and open commitments. Search by the specific deal or thread when one contact is attached to several opportunities. Use the supplied packet when the user limits the task to it. Match by email, company and meeting identity before joining records. If several people still match, ask which one. A missing CRM record need not block a call supported by an invitation or thread. When a source is unavailable, say which fact is unresolved.
+
+A cancelled or declined event does not establish an upcoming meeting. Look for its rescheduled occurrence; if none exists, give the rep the verified background and one scheduling check. Compare open tasks with later delivery and acknowledgment. If the buyer has received the promised artifact, flag the stale task for its owner rather than asking the rep to resend. Source retrieval does not update the record.
 
 Put the meeting time and zone, attendees, relevant deal, last buyer question and any unfulfilled seller commitment in a short rep margin. Name who owes what and when. If it is due before the call, give the rep a pre-call action. Treat a CRM close date and amount as targets. Never infer a buyer commitment from a stage label. The conversation card can be delivered from supplied notes alone.
 

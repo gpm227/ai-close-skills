@@ -28,6 +28,8 @@ Filter by owner approval, publication rights, territory and term where applicabl
 
 Return one selected master or an explicit “no approved match.” Record the exact supplied path or link, asset ID/release if available, rights evidence and locator, actual checks, and reason for eliminating the closest alternative. Separate files opened and rendered from manifest-only candidates. If access fails, give the exact file or permission required and a labeled temporary fallback appropriate to the channel. Never recolor, invent or redistribute a substitute as the approved original.
 
+For a portable print or vendor handoff, inspect the selected original with its dependencies disconnected. A valid SVG may contain an external image, a symbol from another file or text that changes when a font is missing. Read the actual file, identify linked artwork or fonts, and compare the rendered result against the approved variant at the final size. Check one defining feature, such as the two knockouts in an approved monogram. A visible wordmark can hide a missing emblem. If the printer needs a self-contained master and only the logo is licensed, ask the release owner for a flattened or outlined approved export. Do not give the vendor separately licensed dependencies. Record the inspected file, the defining feature and the exact release condition.
+
 ## What you get back
 
 A short list: exact file path or link, version, where it's for, any usage limits, and a fallback.

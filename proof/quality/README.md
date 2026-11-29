@@ -18,3 +18,5 @@ The original account qualification produced a correct eligible list from incorre
 For a fresh run, select one request and supply only its inputs and the matching ZIP. Save what the worker produces. Then open the answer key, inspect actual artifacts and note missing evidence. The archive has readable examples of target lists, sales copy, a four-slide deck with speaker notes and a printable one-sheet. These checks establish performance on one unseen case per job. Native workspace installation, owner judgment, business outcomes and performance on new jobs need their own evidence.
 
 To replay the brand comparison, run the installed brand renderer with `brand-handoff/worker-source.json` as input and an empty destination. Inspect the private and partner files separately. The public design example and its visual review are distinct from this source-fidelity test.
+
+The [November 29 hardening trials](hardening/README.md) include 39 additional public cases and the actual handoff files.

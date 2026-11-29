@@ -31,9 +31,10 @@ class PublisherNeutralTests(unittest.TestCase):
                     with self.subTest(download=path.name, entry=name):
                         content = archive.read(name)
                         if name == f"{path.stem}/LICENSE":
-                            self.assertEqual(content, (ROOT / "plugins/department-skills/LICENSE").read_bytes())
+                            license_dir = ROOT if (ROOT / "skills" / path.stem).is_dir() else ROOT / "plugins/department-skills"
+                            self.assertEqual(content, (license_dir / "LICENSE").read_bytes())
                             continue
-                        if Path(name).name == "SETUP.md":
+                        if Path(name).name == "SETUP.md" and not (ROOT / "skills" / path.stem).is_dir():
                             links = re.findall(
                                 rb"https://github\.com/gpm227/ai-close-skills/blob/([a-f0-9]{40})/"
                                 rb"(CATALOG\.md|company/DEPLOY\.md)(?=\))", content)

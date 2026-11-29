@@ -54,8 +54,10 @@ def run(args):
         if key not in accounts or not site:
             raise ValueError(f"{args.sites.name} row {line}: unresolved account or site ID")
         if site in sites[key]:
-            if sites[key][site] != state:
+            previous_state = sites[key][site]
+            if previous_state and state and previous_state != state:
                 raise ValueError(f"{args.sites.name} row {line}: conflicting states for {key}/{site}")
+            state = state or previous_state
             repeats += 1
         sites[key][site] = state
         refs[key].append(str(line))

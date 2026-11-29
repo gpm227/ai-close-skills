@@ -16,6 +16,10 @@ Use when a buyer needs one page that survives being forwarded without the salesp
 
 Inspect the exported page as a whole. First cover the headline and ask which decision the buyer can make from the specimen. If its meaningful detail disappears at thumbnail size, enlarge or recompose that evidence. At reading size check the headline's last line, page balance and separation between examples and terms. If a single word wraps onto the last line, shorten the headline or make the break intentional. Preserve useful white space. Do not fill a page with new claims. Re-export after changes and check that printed contact details, links and qualifications still work.
 
+For a comparison, build the picture around the variable the buyer is choosing. Place two permitted specimens at the same scale, align the feature under comparison, and label both conditions directly. For example, two cutaway samples can place the same mounting-hole centers on a shared datum, so a maintenance buyer sees which part fits. A strip of unrelated product shots cannot answer that question. Use the owner's chosen reference for this compositional decision, the rate sheet for price and the actual order route for the action.
+
+When reviewing the export, record the version the owner rejected, the reference or feature they selected, and the exact region of the new page where the requested information is visible. A documented preference supplies the test. Only feedback on this export establishes the owner's acceptance of it. A buyer who sees a printout must still have the order details, price basis and usable contact method without a separate note.
+
 Deliver source, tested print export when possible, and a short evidence note. A fresh reader should be able to explain what they get, how it is priced and what follows the action.
 
 [Practice with an editable, printable buying brief](examples/practice.md).
