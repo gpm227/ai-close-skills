@@ -11,3 +11,9 @@ The same-input HubSpot Sales 2.3.0 comparison used its published workflows with 
 ### One-sheet design approval
 
 On November 29, the owner accepted the revised print designs for Brûlé Press, the seed exchange and Calder Loan Office. This closes C6 for the one-sheet instructions released in revision `7ab37af`. The [accepted seed exchange PDF](approved-one-sheet/seed-exchange.pdf) and its [editable Word source](approved-one-sheet/seed-exchange.docx) preserve the role assignments and three actions from the trial, six write-in fields across two printable slips, and the contact number on each slip. The original trial artifacts remain above for comparison.
+
+| Approved one-sheet | Print copy | Editable source |
+| --- | --- | --- |
+| Brûlé Press ink proof | [PDF](approved-one-sheet/ink-proof.pdf) | [HTML](../../../plugins/department-skills/skills/build-marketing-one-sheet/examples/ink-proof.html) |
+| Seed exchange slips | [PDF](approved-one-sheet/seed-exchange.pdf) | [Word](approved-one-sheet/seed-exchange.docx) |
+| Calder transit case request | [PDF](approved-one-sheet/calder.pdf) | [HTML](approved-one-sheet/calder.html) |
