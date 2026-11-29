@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "plugins/department-skills/skills"
 OUTPUT = ROOT / "chatgpt"
 RESOURCE_DIRS = ("agents", "assets", "examples", "references", "scripts")
-# This edition includes the catalog, deployment guide and the reviewed downloads.
-PUBLIC_EDITION = "https://github.com/gpm227/ai-close-skills/blob/4637172068a9be34d32764b05c07a5dd33c586df"
+# Published catalog revision containing the 36 surviving package links.
+PUBLIC_EDITION = "https://github.com/gpm227/ai-close-skills/blob/7c6f3b1eee63a89ce8e29e2a218fdfd0bebac107"
 
 
 def setup_note(skill):

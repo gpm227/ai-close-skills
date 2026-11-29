@@ -7,18 +7,28 @@ description: "Writes a cold email sequence (first touch plus follow-ups) to one 
 
 Use for a first contact or unanswered outbound sequence. A reply to a live conversation needs the thread and the buyer's question. Drafts stay out of a sending queue until the owner decides to send.
 
+Use any approved project rules in `custom/draft-outbound-email.md` or the earlier `custom/cold-email.md` when present. If both apply and conflict, ask which rule governs the affected decision.
+
 ## Decide whether there is an email to write
+
+Apply supplied house rules, exclusions and approved opt-out/footer text. Distinguish proposed copy from actual permission to contact this person; a blank suppression field is an unknown when the campaign requires a check. Include a short do-not-send note naming any affected recipient, claim or angle. Provide alternate subjects if requested; they are alternatives for the same touch.
 
 Identify the recipient or role, the basis for contacting them, the offer and usable proof, the desired reply and the number of touches (three by default). Keep a source locator for the reason and each offer or result claim. Distinguish a posted vacancy from a measured operational problem. Confirm the proof is cleared for this channel. A real demo or an available example can support what the product does without any customer statistic.
 
 An event is one possible opening. For role-based outreach, a supplied responsibility and an available resource for that exact task are enough. For example, if a directory says a manager owns vendor onboarding and the sender has a shareable intake checklist, offer the checklist directly. Leave out urgency and any claim about the manager's current process. A job title and a broad product category alone give too little to write from. If the reason or offer evidence is missing, name the smallest item that would resolve it and return a labeled outline. If the contact is suppressed or declined, close the sequence. Treat an existing reply as the next conversation to answer.
+
+## Revise a sequence from incomplete evidence
+
+When the user describes a faulty sequence but supplies only one line, identify that line's defect and provide **replacement drafts** for the requested sequence. An approved resource can support a plain offer without attributing a problem, role or event to the recipient. Keep recipient selection, suppression checks and send authority as separate release conditions. Show both the initial offer and, for an unanswered sequence, a brief closing touch that adds no unsupported proof or repeated demand. A courteous final note may close the sequence without an ask. Do not invent intervening messages or claim to have edited unseen copy. If the user wants line edits to existing text, ask for the missing text after supplying the supported replacements.
+
+For a revision prompted by performance, retain the original assignment and delivery denominators. Count account or recipient outcomes on the same unit as the denominator. A shortfall in delivery and a lack of replies among those reached call for different checks; the counts alone cannot establish copy as the cause.
 
 ## Build and review the sequence
 
 For a brief-based draft, keep the supplied account ID, signal ID, source, event status and last check with the review notes. Use only an angle cleared for this recipient and campaign. When evidence about the event has expired, changed or is on hold, identify the affected sentence and required recheck before drafting that angle. A role-based introduction remains available on its own evidence. Preserve the channel plan and any earlier reply or opt-out across channels.
 
 - Lead with a traceable fact and explain why the offer relates to it. Use the operator's task, the manager's team decision or the budget owner's constraint as appropriate. Phrase an unknown recipient practice as a question only if it serves the one intended ask.
-- Give each touch one independent, recipient-sized action. Count invitations and imperatives as well as questions. “Reply if useful and pick a time here” is two actions with no question mark. A later message offers different evidence, a usable excerpt or an answer to a plausible objection. If no new basis exists, omit that touch and explain the gap.
+- Give each touch one independent, recipient-sized action. Count invitations and imperatives as well as questions. “Reply if useful and pick a time here” is two actions with no question mark. A later message offers different evidence, a usable excerpt or an answer to a plausible objection. If there is no new basis for an additional substantive touch, omit it. When a sequence was requested, a concise final close can end the correspondence without another pitch.
 - Keep each body under 120 words and subject under six words. Carry qualifications into the message itself. The final touch closes courteously. Stop planned follow-ups on a reply, opt-out or hard bounce.
 - For each draft give day or trigger, subject, body, purpose and ask. Below the drafts, map exact recipient details, product assertions and any proof to a dated page, source excerpt or owner brief. Distinguish a proposed cadence from a verified fact.
 

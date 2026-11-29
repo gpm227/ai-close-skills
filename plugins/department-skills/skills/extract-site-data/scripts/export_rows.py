@@ -62,7 +62,18 @@ def extract(document):
             raise ValueError(f"Invalid page status or rows for {url}")
         if status != "read" and (rows or not page.get("reason")):
             raise ValueError(f"An unread page needs a reason and cannot supply rows: {url}")
-        pages.append(dict(url=url, status=status, reason=page.get("reason", ""), observations=len(rows)))
+        page_evidence = {}
+        if "snapshot_file" in page:
+            snapshot = page["snapshot_file"]
+            if not isinstance(snapshot, str) or not snapshot.strip():
+                raise ValueError(f"Supply a nonempty snapshot filename for {url}")
+            page_evidence["snapshot_file"] = snapshot
+        locators = page.get("row_locators")
+        if locators is not None and (not isinstance(locators, list) or len(locators) != len(rows)
+                                     or any(not isinstance(loc, str) or not loc.strip() for loc in locators)):
+            raise ValueError(f"Supply one nonempty source locator for each observation on {url}")
+        pages.append(dict(url=url, status=status, reason=page.get("reason", ""),
+                          observations=len(rows), **page_evidence))
         if status != "read":
             continue
         observed = date.fromisoformat(page["observed_date"]).isoformat()
@@ -70,7 +81,9 @@ def extract(document):
             if set(row) - fields.keys():
                 raise ValueError(f"Undeclared field on {url}, observation {index}")
             values = {name: cell(row.get(name), kind) for name, kind in fields.items()}
-            source = dict(source_url=url, observed_date=observed, observation=index)
+            source = dict(source_url=url, observed_date=observed, observation=index, **page_evidence)
+            if locators is not None:
+                source["locator"] = locators[index - 1]
             if any(not values[name].strip() for name in keys):
                 exceptions.append(dict(reason="missing key", values=values, **source))
                 continue
@@ -78,11 +91,13 @@ def extract(document):
             groups.setdefault(key, []).append((values, source))
 
     records, conflicts, duplicate_groups, text_escapes = [], [], [], []
+    retained_sources = []
     repeated = 0
     for observations in groups.values():
         values, source = observations[0]
         retained = values.copy()
         identity = {name: values[name] for name in keys}
+        retained_sources.append(dict(key=identity, **source))
         supplemental_fields = {}
         for name, kind in fields.items():
             published = {}
@@ -110,7 +125,7 @@ def extract(document):
                  observations=sum(page["observations"] for page in pages), retained=len(records),
                  repeated_key_observations=repeated, unresolved_key_observations=len(exceptions),
                  missing_fields={name: sum(row[name] == "" for row in records) for name in fields},
-                 pages=pages, key_exceptions=exceptions, conflicts=conflicts,
+                 pages=pages, retained_sources=retained_sources, key_exceptions=exceptions, conflicts=conflicts,
                  duplicate_groups=duplicate_groups, text_escapes=text_escapes)
     return fields, records, audit
 

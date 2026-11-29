@@ -35,7 +35,7 @@ Never put a fact in a house-rule file. A price recorded in two places will one d
 
 ## Rules for homepage copy
 
-`custom/copywriting.md`:
+`custom/write-conversion-copy.md`:
 
 ```markdown
 # Copywriting house rules
@@ -59,8 +59,8 @@ A house rule is a change to how everyone writes. Treat it like code:
 
 ## Things worth customising first
 
-- **Discount approval route** in `custom/offers.md`.
-- **Banned phrases and claims** in `custom/copywriting.md`.
+- **Discount approval route** in `custom/substantiate-offer.md`.
+- **Banned phrases and claims** in `custom/write-conversion-copy.md`.
 - **Stage definitions and CRM fields** in `custom/sales-enablement.md`.
-- **Opt-out and legal footer text** in `custom/cold-email.md`.
+- **Opt-out and legal footer text** in `custom/draft-outbound-email.md`.
 - **Your framework names**, if your team already speaks in one. A skill that contradicts your internal vocabulary gets ignored.

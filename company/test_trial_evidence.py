@@ -12,7 +12,8 @@ class TrialEvidenceTest(unittest.TestCase):
     def test_catalog_evidence_matches_recorded_artifacts(self):
         proof = ROOT / "proof/quality"
         jobs = {p.parent.name for p in (ROOT / "plugins/department-skills/skills").glob("*/SKILL.md")}
-        cases = jobs - {"build-brand-system"}
+        # This archive includes the channel-writing job now delivered by define-brand-voice.
+        cases = (jobs - {"build-brand-system"}) | {"write-channel-copy-guide"}
         for filename in ("requests.json", "acceptance.json"):
             self.assertEqual(set(json.loads((proof / filename).read_text())), cases)
         results = json.loads((proof / "results.json").read_text())

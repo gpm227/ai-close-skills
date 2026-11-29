@@ -1,11 +1,11 @@
 ---
 name: define-brand-voice
-description: "Builds a writing style guide from your approved writing and the edits your best editor actually makes. Use for voice and tone guidelines, a style guide, or \"make AI write like us.\""
+description: "Build a writing style guide from approved work and editorial corrections, or adapt an approved message into a reusable channel copy guide for web, email and product screens. Use for voice and tone, channel guidelines, and teaching writers how the same promise changes by placement."
 ---
 
 # Define brand voice
 
-Recover the editorial decisions that distinguish this company's writing. When the user already has a guide and needs copy for one placement, apply that guide directly.
+For a house voice guide, recover the editorial decisions that distinguish the company’s writing using the workflow below. For guidance across channels, follow [the channel workflow](references/channel-guide.md) with one approved promise, the real actions available and the placement limits. You can do that job without edited pairs. When the user asks for both, derive the house rules once and apply them only where the channel evidence supports them. For copy in a single placement, apply the existing guide directly.
 
 ## You'll need
 

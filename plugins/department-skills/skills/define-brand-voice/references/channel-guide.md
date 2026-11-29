@@ -1,8 +1,3 @@
----
-name: write-channel-copy-guide
-description: "Turns your brand voice into specific patterns for each channel (homepage, email, product screens, sales docs) with examples. Use for channel guidelines, copy guidelines by channel, or \"how should we write for email versus the website.\""
----
-
 # Define copy by channel
 
 Give each channel a usable pattern, a real example, and a test that keeps the promise intact as the action changes. For one finished asset, use the corresponding copywriting workflow.
@@ -37,12 +32,4 @@ The button says "Book a call." The form collects a preferred time and someone co
 - Every button label matches what happens after the click.
 - No channel version adds a benefit the others don't have.
 
-Apply the matrix to [a date request across web, mobile and service email](examples/practice.md).
-
-## Try it on your work
-
-The message, the channels and what the reader can actually do in each placement. Include voice rules if available.
-
-> Show how to express the same promise in each channel. Give me copy patterns, examples and an accurate next action for each placement.
-
-**Get the download.** On GitHub, keep the branch or commit shown for this file. Open `CATALOG.md` in the repository’s file tree and download `write-channel-copy-guide.zip`. If someone sent you the ZIP, open its `SETUP.md` for the first run. For a company release, use `company/DEPLOY.md` in your private repository.
+Practice on [the cross-channel request case](../examples/channel-practice.md).

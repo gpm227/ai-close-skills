@@ -24,7 +24,7 @@ Produce a complete account decision ledger and a separate eligible-only file. St
    ```
 
    Use `--scope company` for a company-wide size band plus territory presence. For differently defined rules, including multiple counts or a headquarters test, apply those exact rules separately. If execution is unavailable, calculate manually and provide the same ledger and eligible-only CSV. Never claim the runner checked a condition it cannot express.
-4. A confirmed exclusion or an already-exceeded maximum is decisive despite other gaps. A partial roster below the minimum cannot establish a failure. Missing geography can change either bound. If unresolved flags could affect eligibility, hold the account and give the precise missing evidence. Reject an orphan site ID or a repeated site ID with contradictory geography before delivering a prospecting file.
+4. A confirmed exclusion or an already-exceeded maximum is decisive despite other gaps. A partial roster below the minimum cannot establish a failure. Missing geography can change either bound. For a held account, list every independent check still needed. Use the source crosswalk to name the outstanding exclusion when the runner sees only an unknown flag. Reject an orphan site ID or a repeated site ID with contradictory geography before delivering a prospecting file.
 
 ## Deliver and reconcile
 

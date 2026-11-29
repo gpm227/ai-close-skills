@@ -14,7 +14,9 @@ Use for a reusable claim register from approved marketing material, case studies
 3. Record public-use permission independently of truth: permitted name or anonymity, channel, wording constraints, expiry, approver and where permission was granted. Removing a client name does not widen a channel-limited grant. Unknown permission keeps the relevant claim internal.
 4. If newer evidence, a withdrawn approval or conflicting measurements undermine a row, retain its ID and history, withdraw affected language and identify the downstream placements to review. Two independently valid segments may support two narrower claims. Record unresolved discrepancies explicitly.
 
-Return an editable table or CSV, usable claims first. Include status, approved audience/channel, recheck date or event and one actionable reason for each withheld item. Put exact evidence and restricted materials in the owner's private register; share only approved wording and limitations with downstream writers.
+Return an editable table or CSV, usable claims first. Include status, approved audience/channel, recheck date or event and one actionable reason for each withheld item. For each changed permission, compare the old and new grants by placement, audience and channel. Keep permissions that still apply, including any expiry. Give each affected owner a ticket with the claim ID, placement, exact requested change and condition for closing it. Mark the change pending until the placement has been checked. Never report a live removal from a register edit alone.
+
+Keep three outputs distinct when needed: (1) paste-ready approved language for the requested destination, with conditions that must travel with the claim; (2) internal placement changes, including removal or replacement instructions; (3) the owner's register, evidence, permission history and holds. Keep the public handoff free of operational notes and private source excerpts.
 
 [Practice with a scoped pilot and an expiring quotation](examples/practice.md).
 

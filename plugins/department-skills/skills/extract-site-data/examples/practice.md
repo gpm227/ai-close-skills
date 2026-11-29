@@ -26,3 +26,5 @@ For B2 the apostrophe is a spreadsheet safety transformation; the source name be
 ## Different case
 
 “p3 now loads and lists B1 with a different phone, with no date or authority distinguishing the copies. The same page also lists ‘Oak Yard’ at a different address with no ID.” Keep one B1 row, record the two conflicting locations/cell values and leave phone unresolved unless a source priority is approved. Preserve the no-ID observation in the exceptions log; name similarity does not establish identity. A correct reconciliation accounts for it and the conflicting observation without silently manufacturing a fourth ID. If browsing is unavailable, the supplied snapshots suffice for this case.
+
+For a snapshot handoff, put `"snapshot_file": "practice.md"` on Page 1 and supply `"row_locators": ["Snapshot table / Page 1 / B1", "Snapshot table / Page 1 / B2"]`. The B2 entry in `retained_sources` should then identify this file and the second listing, even though B2 appears only once. A partial locator list must stop the export before any files are written.

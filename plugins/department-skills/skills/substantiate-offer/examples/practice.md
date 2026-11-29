@@ -25,3 +25,15 @@
 ## Second request
 
 “The new delivery sheet says $1,200, but last week's approved quote template still says $900 for exactly the same scope. No effective date is given.” Expected: hold the public price, cite both records and ask the pricing owner which governs. Preserve the separately approved deliverables and unchanged timing if they still have current support.
+
+## Design a remedy that finance can fund
+
+A second publisher asks for a one-queue review. Each review takes five analyst hours at $80 per hour. There are 28 available hours. Finance approved $800 per review and requires at least 35% gross margin. Sales proposes one repeat taking two extra hours, payable by the seller whenever its review omits a supplied rule. No repeat remedy has approval.
+
+| Decision | Calculation |
+| --- | --- |
+| Base review | $400 cost; ($800 − $400) / $800 = 50% margin. Five whole base reviews fit. |
+| Every buyer claims the repeat | $560 cost per buyer; 30% gross margin at $800. Four fully reserved reviews fit (28 / 7). Four repeats would require eight extra hours costing $640. |
+| Minimum fee with full reserve | $560 / 0.65 = $861.538…; round up to $861.54 if quoted to the cent. |
+
+The sales owner can launch the approved $800 base review with its stated scope. The repeat needs both capacity reserved and an approved remedy. A proposed $861.54 price requires finance approval. A public headline claiming the repeat at $800 fails the margin and authority checks.
