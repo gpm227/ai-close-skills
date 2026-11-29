@@ -1,0 +1,4 @@
+"exact_pair","Item","Room","source_url","observed_date"
+"[""Map"",""Blue""]","Map","Blue","https://x.example/ex/1","2026-11-29"
+"[""Map"",""Green""]","Map","Green","https://x.example/ex/1","2026-11-29"
+"[""Drum"",null]","Drum","","https://x.example/ex/2","2026-11-29"

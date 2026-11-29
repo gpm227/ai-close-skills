@@ -1,5 +1,6 @@
 """Check the single partner pilot from its downloadable package."""
 import json
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -152,7 +153,14 @@ class BrandPilot(unittest.TestCase):
         output = self.work / "output"
         device = self.data["sheet"]["device"]
         proof = (output / "one-sheet.html").read_text()
-        self.assertIn('<figure><picture><source media="screen and (max-width: 40rem)"', proof)
+        artwork = re.search(
+            r'<picture><source media="\(max-width: 40rem\)" srcset="([^"]+)">'
+            r'<img src="([^"]+)"[^>]+></picture><img class="print-art" src="([^"]+)"', proof)
+        self.assertIsNotNone(artwork, "Expected mobile, desktop and print image sources")
+        mobile, desktop, print_image = artwork.groups()
+        self.assertTrue(desktop == print_image and mobile != print_image,
+                        "Print must use the landscape artwork at either viewport")
+        self.assertIn("@media print{.specimen figure picture{display:none}", proof)
         self.assertIn('<img src="data:image/png;base64,', proof)
         self.assertIn(device["finding"], proof)
         self.assertNotIn('<section class="cards">', proof)
