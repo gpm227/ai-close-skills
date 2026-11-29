@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shift handoff workshop</title>
 <style>
-@page { size: Letter; margin: .66in; }
+@page { size: Letter; margin: .72in; }
 * { box-sizing: border-box; }
 body { margin: 0; color: #172a37; background: white; font: 17px/1.45 Arial, Helvetica, sans-serif; }
 main { margin: 2rem auto; max-width: 7.18in; padding: 0 20px; }
@@ -38,15 +38,23 @@ footer a { overflow-wrap: anywhere; width: fit-content; }
   h1 { font-size: 40pt; }
   .ticket { border-left-width: 9pt; }
 }
+.terms { display:grid; grid-template-columns:1fr 1fr; gap:2em; padding:.6em 0; }
+.terms h2 { display:flex; gap:.45em; align-items:center; font-size:1.2em; }
+.terms h2 svg { flex:none; width:1.15em; height:1.15em; fill:none; stroke:#23485c; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; }
+.terms ul { margin:.55em 0 0; padding-left:1.12em; }
+.terms li+li { margin-top:.45em; }
+.fee span { font-size:.85em; white-space:normal; }
+@media screen and (max-width:560px) { .terms { grid-template-columns:1fr; gap:1em; } }
+@media print { main { padding-top:.1in; } .ticket { padding:1.3em 1.1em; } figure { margin-block:1.8em; } }
 </style>
 </head>
 <body>
 <main>
 <header>
 <h1>Shift handoff workshop</h1>
-<div class="fee"><strong>$480</strong><span>60 minutes · One revision</span></div>
+<div class="fee"><strong>$480</strong><span>One depot · Remote workshop</span></div>
 </header>
-<p class="offer">Build an editable handoff sheet for one depot in a remote workshop. <a href="mailto:workshops@example.org">Request workshop dates</a>.</p>
+<p class="offer">Give the next shift one place to find each open repair and the person taking it over.</p>
 <figure>
 <figcaption>Illustrative handoff row</figcaption>
 <dl class="ticket">
@@ -55,13 +63,18 @@ footer a { overflow-wrap: anywhere; width: fit-content; }
 </dl>
 <dl class="owner"><dt>Receiving owner</dt><dd>Evening supervisor</dd></dl>
 </figure>
+<div class="terms">
 <section>
-<h2>Who owns the open repair?</h2>
-<p>The sheet pairs each equipment ID with the person responsible on the next shift.</p>
-<p class="scope">Send a sample handoff before the session. You receive the editable sheet and one revision. Software setup is outside the workshop.</p>
+<h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8 M8 16h6"/></svg>What you receive</h2>
+<ul><li>One editable handoff sheet for your depot.</li><li>One revision after the workshop.</li></ul>
 </section>
+<section>
+<h2><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="1.5"/><path d="M7 3v5m10-5v5M3 10h18"/></svg>Before the session</h2>
+<ul><li>Send a sample handoff from your depot.</li><li>Plan for 60 minutes online. Software setup is excluded.</li></ul>
+</section>
+</div>
 <footer>
-<strong>For workshop dates</strong>
+<strong>Request workshop dates</strong>
 <a href="mailto:workshops@example.org">workshops@example.org</a>
 </footer>
 </main>
