@@ -30,3 +30,7 @@ For a renewal campaign, change the rule to active customers only and keep the re
 The rule is city ownership. A city utility outsources final invoice approval to a private operator. Its verified in-house billing lead is listed beside a shared department address.
 
 **Check.** Keep the city utility and in-house lead; identify the private approval owner as context. Attach the shared address to the utility. If the campaign explicitly requires in-house final approval, the same city utility fails that gate.
+
+## Find contacts from the identifiers you have
+
+A supplied list has the same profile twice and another person with the same surname at a subsidiary. Enrich the first profile once. Hold the subsidiary match until the scope and employer are confirmed.

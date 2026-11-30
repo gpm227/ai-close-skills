@@ -37,3 +37,7 @@ Randomize at account level before Day 0. Both contacts inherit their group's ass
 Eight assigned accounts. The window is based on booking creation. One meeting was booked before the window and held during it. A second was booked inside it, then moved two days with the same meeting ID. Both accounts are assigned.
 
 **Check.** One new booking, one of eight accounts booking (12.5%), and one pre-existing meeting held. The reschedule adds zero bookings. The held meeting may count in an all-held operational report, but does not convert one of the newly booked meetings.
+
+## Run an account-based campaign across a named list
+
+If two named buyers at one company qualify for different creative variants, keep the company in one arm. An open deal routes to its owner under the campaign rule.

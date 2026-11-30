@@ -4,7 +4,7 @@ What are you working on? Pick a job, bring the files you have, and try it in Cha
 
 [Sales](#sales) · [Marketing](#marketing) · [Operations](#operations) · [Reporting](#reporting) · [Analytics](#analytics)
 
-[Browse all 39 skills](SKILLS.md) · [Install](#install) · [Set up your team](company/DEPLOY.md)
+[Browse all 51 skills](SKILLS.md) · [Install](#install) · [Set up your team](company/DEPLOY.md)
 
 ## Sales
 
@@ -48,9 +48,9 @@ Bring visits, form starts and submissions for each period, split by traffic sour
 
 ## Install
 
-**ChatGPT.** Open the [skill directory](SKILLS.md) and choose a job. All 39 jobs have a standalone ZIP. Upload it through Skills in a supported workspace, or unzip it and attach the instructions and any supporting files the job needs. [ChatGPT setup](company/DEPLOY.md#run-one-job-in-chatgpt)
+**ChatGPT.** Open the [skill directory](SKILLS.md) and choose a job. All 51 jobs have a standalone ZIP. Upload it through Skills in a supported workspace, or unzip it and attach the instructions and any supporting files the job needs. [ChatGPT setup](company/DEPLOY.md#run-one-job-in-chatgpt)
 
-**Claude Code.** Add the marketplace once. The first plugin includes the 36 department skills. The second adds three skills for maintaining a company brief, preparing a sales playbook and diagnosing a conversion drop.
+**Claude Code.** Add the marketplace once. The first plugin includes the 48 department skills. The second adds three skills for maintaining a company brief, preparing a sales playbook and diagnosing a conversion drop.
 
 ```text
 /plugin marketplace add gpm227/ai-close-skills
@@ -69,3 +69,5 @@ npx skills add gpm227/ai-close-skills --skill period-report
 [Add your house rules](CUSTOMISING.md) · [Deploy and update skills](company/DEPLOY.md) · [Suggest a change](CONTRIBUTING.md) · [Contact Greg](mailto:greg@aiclosehq.com)
 
 [MIT license](LICENSE). The marketing collection adapts the taxonomy of [Corey Haines’ marketing skills](https://github.com/coreyhaines31/marketingskills).
+
+The [MoltSets GTM Skills Library](https://moltsets.com/library/all-skills/) informed the prospecting, CRM, search and advertising workflows. Its contributors include MoltSets, Robb Clarke, Sam Dunning, Alex Fine, Jesse Ouellette and Oleg Lysiak. The instructions and practice cases here were written for this collection.

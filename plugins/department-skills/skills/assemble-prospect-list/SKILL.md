@@ -25,6 +25,12 @@ Company columns: account ID, name, domain, hard-rule evidence, source locator, d
 
 [Practice with company and person suppressions, stale employment and an absent address](examples/practice.md).
 
+## Find contacts from the identifiers you have
+
+Start with the cheapest reliable key already supplied. For a profile list, deduplicate canonical profile URLs, then match exact employer. For names and companies, resolve the employer domain first and retain ambiguous names for review. For an email, distinguish a named business address from a shared mailbox and confirm that the returned person still works there. With only an offer, propose a market, buying roles and title variants from what the product does. Keep those filters provisional until supported by a qualifying account. Expand only through the requested accounts or approved search territory.
+
+Offer email-only, phone-only or combined output. Keep each channel, verification grade, source and date in separate fields. Report missing channels and distinct people separately. For a paid lookup, check the provider’s balance, per-field price and batch limits before proceeding within the authorized budget. Reuse prior successful lookups. A candidate with an unverified or catch-all address stays in the appropriate risk group. Export the exact search and exclusions alongside the list.
+
 ## Try it on your work
 
 The kinds of companies and roles you want, the intended use and a directory, account list or public research scope.

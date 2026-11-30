@@ -30,6 +30,12 @@ Put the opening and first question at the top. Add short branches with lines tha
 
 [Rehearse a requested form-review call and convert it to a cold opening](examples/practice.md).
 
+## Turn account research into buyer questions
+
+When the team uses SPICED, organize the evidence by situation, pain, impact, critical event and decision. Use the buyer’s language for confirmed problems and consequences. A new facility, competitor promotion or public hiring plan can support an opening question. It cannot establish the buyer’s urgency, budget or decision process. Quote commitments with their source, date and owner.
+
+Choose the first question from a verified market observation that matters to this account. Show what answer would change the plan. Tie the next step to the buyer’s actual deadline or leave timing open. If only the account’s website is available, return a useful opening and label the remaining fields as questions.
+
 ## Try it on your work
 
 Who is on the call, what you want to learn or agree, and any account or conversation notes.

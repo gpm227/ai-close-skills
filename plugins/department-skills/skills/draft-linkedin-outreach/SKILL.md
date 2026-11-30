@@ -1,11 +1,11 @@
 ---
 name: draft-linkedin-outreach
-description: "Writes a LinkedIn connection note and two short follow-ups to one person, based on something real about them. Use for LinkedIn outreach, connection requests, LinkedIn DMs, or social selling messages."
+description: "Drafts LinkedIn invitations, direct messages and replies to relevant public discussions. Use for social selling, finding posts to comment on or qualifying people who engaged with a post."
 ---
 
 # Draft LinkedIn outreach
 
-Use for a private invitation or direct message to one professional. A public post needs the author's evidence and voice instead. Read the supplied profile excerpt or post, source and date, relationship state, reason to connect and the desired outcome. Without a specific, attributable detail, ask for a profile excerpt or use an explicitly supplied shared context. Never infer personal acquaintance or attendance.
+For comments or an engagement export, start with “Find a discussion worth joining” below. For a new standalone post, use the LinkedIn post-writing skill. For a private invitation or direct message, start here. Read the supplied profile excerpt or post, source and date, relationship state, reason to connect and the desired outcome. Without a specific, attributable detail, ask for a profile excerpt or use an explicitly supplied shared context. Never infer personal acquaintance or attendance.
 
 Check the latest accessible buyer-authored thread and the rep’s connected/pending status before drafting. Match the person by employer and profile or CRM ID. If they requested the resource in an existing email thread, point the rep to that thread and give no LinkedIn sequence. A prior connection or public post does not override an explicit channel choice. If relationship state is unavailable, label the appropriate variants conditional or ask for the one fact that changes the draft.
 
@@ -24,6 +24,12 @@ Write as the named sender. Distinguish the recipient's own statement from their 
 Return paste-ready drafts, stage and condition for each, and separate notes mapping every personalized detail to its source. Count the final invitation including punctuation and spaces. If two follow-ups would repeat the same pitch, explain which one you omitted. Drafting completes the job.
 
 [Practice on a speaker listing, with a pending-invite variation](examples/practice.md).
+
+## Find a discussion worth joining
+
+Use permitted post links, a supplied engagement export or a connected source to find recent discussions by the target buyers or people they follow. Verify each author, date, market and the particular point a colleague could add to. Rank a short comment queue by relevance and the expertise your team can actually contribute. Show post URL, relevant passage in your own words, draft response and why the author or audience fits.
+
+When the request is for prospects from a discussion, deduplicate commenters or reactors, verify current employer and role, then apply the account rules. Keep the engagement type and source beside each person. A reaction alone says little about purchase intent. Return a separate research list and keep drafts unpublished until approved.
 
 ## Try it on your work
 

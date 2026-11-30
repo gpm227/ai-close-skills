@@ -30,3 +30,7 @@ Change F1 to a cold outbound call with no prior contact and F3 to “identify th
 ## A moved meeting and a fulfilled promise
 
 On Nov 2 the CRM shows T6 “send sample.” A Nov 3 reply says “I received it; can we review the exception field?” The original Wednesday invitation was cancelled. The calendar has an active Thursday 10:00 Pacific follow-up with the same buyer address and subject. Prepare the card. Use Thursday, open on the exception field, and ask T6’s owner to reconcile the stale task. The rep should not send the same sample again. If Thursday is also cancelled, give the background and ask which meeting to prepare for before assigning a time.
+
+## Turn account research into buyer questions
+
+A venue advertises Thursday events and a competitor promotes Friday. Ask how Thursday bookings have been performing. Leave weak demand and revenue impact unknown until the buyer speaks.

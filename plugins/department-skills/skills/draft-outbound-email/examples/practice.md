@@ -48,3 +48,7 @@ Purpose: Give the recipient a low-pressure final opportunity tied to the owner f
 An account has two contacts. The queue says both are unanswered. Lia replies “Yes, please send the worksheet. No more pitches.” Ren’s only response is an automatic absence through May 9. The approved campaign calls for an eligibility check on the first day after return. A shareable worksheet exists; nobody authorized sending.
 
 For Lia, draft a fulfillment note for use with the approved worksheet attached and stop the pitches. For Ren, draft the offer and a closing note conditional on a May 10 history and eligibility check. Preserve separate contact histories. If Ren’s latest message instead says “Remove me,” suppress the planned follow-up and route the request. Leave the status pending confirmation unless a record verifies suppression.
+
+## Give each follow-up a reason to exist
+
+A buyer replies ‘talk in March’ after the first touch. Remove them from the generic follow-ups and preserve their requested timing in the handoff.

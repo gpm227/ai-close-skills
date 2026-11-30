@@ -38,6 +38,12 @@ For a brief-based draft, keep the supplied account ID, signal ID, source, event 
 
 [Practice on a documented expansion with private proof](examples/practice.md).
 
+## Give each follow-up a reason to exist
+
+Use the buyer’s stage and the sales cycle to propose spacing. Show each touch’s purpose, timing, new evidence or question, sender and stop rule. Let later touches answer a likely buyer question, introduce a substantiated detail or close the loop. If no new reason to write exists, shorten the sequence. A claim such as ‘your team visited our pricing page’ requires evidence at the stated level.
+
+Keep variants tied to one testable change. Check reply, unsubscribe, bounce and booked-meeting branches before offering an import-ready draft. A buyer who asks for a later month exits the current sequence. Return their words, requested window, owner and original thread. Keep the specific day open unless the buyer supplied it. Preserve suppression across tools and channels. Mark calendar dates or intervals as proposals until the campaign owner sets the send window.
+
 ## Try it on your work
 
 An offer, the recipient’s role or responsibility and the next step you want. Add a relevant trigger if available.

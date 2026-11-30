@@ -1,6 +1,6 @@
 # AI Close department skills
 
-This guide covers the 36 skills available as individual ChatGPT downloads. You can also [browse the full library by job](SKILLS.md). Use them when you need to decide which vendor to hire, give a designer a brief, get a sales rep ready for a call, or figure out why a campaign went quiet. Each skill tells the assistant what to ask for, what to deliver, and how to check its work.
+This guide covers the 48 skills available as individual ChatGPT downloads. You can also [browse the full library by job](SKILLS.md). Use them when you need to decide which vendor to hire, give a designer a brief, get a sales rep ready for a call, or figure out why a campaign went quiet. Each skill tells the assistant what to ask for, what to deliver, and how to check its work.
 
 ## Table of Contents
 
