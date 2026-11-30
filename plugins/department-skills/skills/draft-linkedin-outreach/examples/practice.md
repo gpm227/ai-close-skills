@@ -23,3 +23,7 @@ The invitation contains 128 characters, including spaces and punctuation. It con
 The parties are connected. The recipient’s latest email asks for the worksheet in that thread and asks to keep the discussion there. The sender requests a LinkedIn introduction about the same worksheet.
 
 **Check.** Deliver zero LinkedIn messages. Point the sender to the existing email obligation. If the buyer instead explicitly asks to continue by LinkedIn, draft a response to that request, with the resource if available; skip the invitation and cold opener.
+
+## Find a discussion worth joining
+
+A target buyer comments on a specific installation problem. A consultant merely likes the post. Draft a substantive response to the problem and keep the consultant outside the qualified-buyer count.

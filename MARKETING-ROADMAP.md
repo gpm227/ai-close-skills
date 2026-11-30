@@ -106,3 +106,7 @@ Where a job needs analysis rather than production, the AI Close department libra
 | Offer design and substantiation | [Build an offer from evidence](plugins/department-skills/skills/substantiate-offer/SKILL.md) |
 | Automation diagnosis | [Diagnose a failed GTM automation](plugins/department-skills/skills/diagnose-workflow-failure/SKILL.md) |
 | Sales call preparation | [Prepare a sales call](plugins/department-skills/skills/prepare-sales-call/SKILL.md) |
+| Upload file and exclusions | [Prepare a customer list for ad matching](plugins/department-skills/skills/prepare-ad-audience/SKILL.md) |
+| Editorial queue | [Choose search topics that can bring in buyers](plugins/department-skills/skills/choose-search-topics/SKILL.md) |
+| Offers worth testing | [See what competitors are advertising](plugins/department-skills/skills/review-competitor-ads/SKILL.md) |
+| Working tool and test cases | [Build a calculator or checklist buyers can use](plugins/department-skills/skills/build-buyer-tool/SKILL.md) |

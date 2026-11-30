@@ -7,7 +7,7 @@
     {
       "name": "department-skills",
       "source": "./plugins/department-skills",
-      "description": "36 department skills for ChatGPT and Claude. Each download includes instructions, sample inputs and a way to check the result."
+      "description": "48 department skills for ChatGPT and Claude. Each download includes instructions, sample inputs and a way to check the result."
     },
     {
       "name": "aiclose-skills",
@@ -17,6 +17,6 @@
   ],
   "metadata": {
     "description": "Skills for sales, marketing, operations, reporting and analytics. Choose a job and bring your files.",
-    "version": "0.3.0"
+    "version": "0.4.0"
   }
 }

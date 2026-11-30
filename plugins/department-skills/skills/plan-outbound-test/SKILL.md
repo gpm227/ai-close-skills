@@ -31,6 +31,12 @@ Return a one-page test brief with the selected question and its basis, a rep seq
 
 [Practice with two contacts per account and unequal deliveries](examples/practice.md).
 
+## Run an account-based campaign across a named list
+
+Split the approved accounts into groups by a common buying problem and the evidence available for the offer. Define what can be reused across a group and what must be verified for a single account. Assign buying roles, channels, sequence owner, daily capacity and stop conditions. Reserve unmatched accounts for research. Check a sample from each group for claims that would be false at another account.
+
+Deliver an account assignment file, the offer and evidence for each group, a copy brief per touch, suppression and collision checks, launch checklist and measurement window. A launch package can be prepared without sending. Before activation, confirm owners, capacity, destination, spend and authorization. Keep one account in one test arm even if multiple buyers or channels are involved.
+
 ## Try it on your work
 
 The audience, offer, outreach capacity and result you want to measure.

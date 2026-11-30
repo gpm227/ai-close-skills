@@ -19,6 +19,12 @@ For a reproducible export, prepare the inspected observations using [the input e
 
 [Practice on supplied directory snapshots](examples/practice.md).
 
+## Research a field across company websites
+
+For an account list, define the exact question and acceptable evidence: current open positions in a named function, published pricing terms, listed partners or a stated service area. Bind every observation to the input account ID and exact domain. Start with the relevant careers, pricing, partner or location page. Capture the supporting phrase or row, URL and date.
+
+Return one answer per input account with its unit, evidence and coverage. Distinguish an explicit ‘no openings’ from a missing careers page or an inaccessible applicant system. URL redirects, parent-company pages and syndicated job boards require an account match. Reconcile accounted-for inputs even when they yield no observations.
+
 ## Try it on your work
 
 The public pages or saved captures, the fields you need and what one output row should represent.

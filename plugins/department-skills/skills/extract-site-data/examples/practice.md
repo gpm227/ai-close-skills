@@ -32,3 +32,7 @@ For a snapshot handoff, put `"snapshot_file": "practice.md"` on Page 1 and suppl
 ## A price on a dated capture
 
 A capture named august.html shows a Basic fee of 29 on August 31. You inspect the file November 29. Preserve the two dates in the evidence, and report 29 as the captured fee. A November pricing decision needs a more recent authoritative source.
+
+## Research a field across company websites
+
+One careers page says ‘no open roles’ and another redirects to an unavailable board. Report zero for the first and unknown for the second.

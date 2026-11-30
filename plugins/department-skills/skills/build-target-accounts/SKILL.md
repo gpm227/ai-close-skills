@@ -32,6 +32,12 @@ Retain each account ID once with the actual evidence type, count and scope, evid
 
 [Try both site-roster and published-count examples](examples/practice.md).
 
+## Find companies like your best customers
+
+When the brief starts with closed-won customers, choose seed accounts by the result the owner wants to repeat. Record why each belongs and look for the same signals among lost or poor-fit accounts. Derive candidate filters from those differences. A common attribute in a small set of wins is a hypothesis. Search an approved company source for net-new accounts, then run the existing qualification rules. Suppress seed companies, customers and open opportunities where the campaign calls for new logos.
+
+For an existing CRM segment, express the brief as explicit conditions with inclusive boundaries and a stated AND/OR grouping. In HubSpot or Attio, preview matching unique company IDs, exclusions and boundary cases. Deliver a reusable filter and dated membership snapshot. Get approval before saving a live segment or enrolling people.
+
 ## Try it on your work
 
 A list of companies, your qualification rules and any exclusions.

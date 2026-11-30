@@ -51,3 +51,7 @@ The eligible-only file has one ID, G. No site CSV is created. In both rows the d
 In a single approved snapshot with stable account A/site S, one row has a blank state and another has CO. Qualify a complete, cleared account requiring exactly one CO site. Reverse the rows, then replace the blank with AZ.
 
 **Check.** Either blank/CO order yields one eligible account, one distinct site, one repeated row and both locators. CO/AZ is a source conflict; return its row and produce no exports.
+
+## Find companies like your best customers
+
+A 50–100 employee rule includes both endpoints. A seed customer at 75 staff helps define the search but stays out of a new-logo campaign.

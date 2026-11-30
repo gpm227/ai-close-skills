@@ -26,6 +26,12 @@ Document the CRM's verified recovery method if known. Otherwise flag recovery as
 
 [Practice a three-pair review with a shared mailbox and a suppression conflict](examples/practice.md).
 
+## Resolve a CRM match with mixed evidence
+
+For a HubSpot duplicate suggestion or an Attio pair, compare the immutable IDs, full profile URLs, employer history, email type and association dates. A verified shared company phone or role inbox can belong to several people. Keep distinct people separate when other evidence supports them. A profile lookup can break a tie only if it points to the particular person. Record the evidence for each conflicting field.
+
+Choose the survivor using the owner’s CRM policy. Show which activities, opportunities, owners, opt-outs, associations and field values need to survive. Preview the pair and obtain explicit approval before any merge. Recheck both records immediately before an approved change. A missing record on retry requires inspecting whether the pair was already merged.
+
 ## Try it on your work
 
 A CRM export with record IDs and available identity fields, such as company, email or domain.
